@@ -7,3 +7,8 @@ With some partial respect to realism, this mod drastically reduces the presence 
 
 # ISRU
 With omnipotent Ore being stripped of its Godhood, the [ISRU chains](Resources) are proposed and encouraged for use by seasoned modders. Ore abundance is capped to 5% and its presence chance to 80%. It will be inconvenient for most players... but it will still be around.
+
+# Compatibility
+Known planet packs that possess their own configurations for this mod:
+* JNSQ
+* Whirligig World
