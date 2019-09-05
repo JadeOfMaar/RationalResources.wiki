@@ -1,4 +1,4 @@
-The engines provided by this mod are provided to set a baseline for other such engines that may be waiting to be made in other mods, and to provide more use cases for the novelty propellants encouraged by this mod:
+The engines provided by this mod are to set a baseline for other such engines that may be waiting to be made in other mods, and to provide more use cases for foreign atmospheres and for the novelty propellants encouraged by this mod:
   
 # Nuclear Turbojet
 ![Nuclear turbojet](https://i.imgur.com/LIzVCZ4.jpg)
