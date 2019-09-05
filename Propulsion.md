@@ -2,7 +2,7 @@ The engines provided by this mod are provided to set a baseline for other such e
   
 # Nuclear Turbojet
 ![Nuclear turbojet](https://i.imgur.com/LIzVCZ4.jpg)
-* **RR J-406 "Main Coon"**: A clone of the Panther with only its Wet mode for performance reasons. Its peak thrust occurs around Mach 2 and its top speed is at Mach 2.8. The Main Coon includes a small nuclear reactor converter which steadily produces **ElectricCharge** but also produces **ThermalPower** which is consumed along with **IntakeAtm** by the engine module. It is an experimental engine and is prone to overheat if kept at full throttle for a long time and not given ample cooling. Its thrust rating increases in thicker atmospheres than Kerbin's. As this engine does not require LiquidFuel or Oxygen it can operate indefinitely on Eve and Duna... until its nuclear core fizzles out from use.  
+* **RR J-406 "Main Coon"**: A clone of the Panther with only its Wet mode for performance reasons. Its peak thrust occurs around Mach 2 and its top speed is at Mach 2.8. The Main Coon includes a small nuclear reactor converter which steadily produces **ElectricCharge** but also produces **ThermalPower** which is consumed along with **IntakeAtm** by the engine module. It is an experimental engine and is prone to overheat if kept at full throttle for a long time and not given ample cooling. Its thrust ratings increase in thicker atmospheres than Kerbin's but its ability to overheat its reactor and flameout also increases. As this engine does not require LiquidFuel or Oxygen it can operate indefinitely on Eve and Duna... until its nuclear core fizzles out from use.  
 
 | Propellants | Thrust (Static ~ Peak) | Speeds (At Max Thrust, Top) | Isp | 
 | -- | -- | -- | -- |
