@@ -6,7 +6,7 @@ The engines provided by this mod are to set a baseline for other such engines th
 
 | Propellants | Thrust (Static ~ Peak) | Speeds (At Max Thrust, Top) | Isp | 
 | -- | -- | -- | -- |
-| IntakeAtm, CoreHeat | 130 ~ 472 kN | Mach 2.5, 2.8 | 2000s |
+| IntakeAtm, ThermalPower | 130 ~ 472 kN | Mach 2.5, 2.8 | 2000s |
 
 | Reactor temps (Optimal, Shutoff) | Production per sec | Life expectancy |
 | -- | -- | -- |
