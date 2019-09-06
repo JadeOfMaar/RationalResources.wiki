@@ -47,7 +47,7 @@ These provide only exosphere bands-- resources that can be harvested while orbit
 Because KSP's default planets are odd-balls, some of them have custom specific templates.
 
 # Config
-To assign templates to a celestial body, simply look here: [SetTemplates_Planetary.cfg](https://github.com/JadeOfMaar/RationalResources/blob/master/GameData/RationalResources/Deployment/SetTemplates_Planetary.cfg). Kerbin, for example, has the following templates assigned: `SrfRock, AtmTerra, OcnTerra`; 
+To assign templates to a celestial body, simply look here: [SetTemplates_Planetary.cfg](https://github.com/JadeOfMaar/RationalResources/blob/master/GameData/RationalResources/Deployment/SetTemplates_Planetary.cfg). Kerbin, for example, has the following templates assigned: `SrfRock`, `AtmTerra`, `OcnTerra`; 
 ```
 +PLANETARY_RESOURCE:HAS[#Tag[SrfRock]]:NEEDS[!RationalResourcesOverride]
 {
@@ -64,8 +64,40 @@ To assign templates to a celestial body, simply look here: [SetTemplates_Planeta
 	@PlanetName = Kerbin
 	@Tag = Applied
 }
++PLANETARY_RESOURCE:HAS[#Tag[AtmGasJovian]]
+{
+	@PlanetName = Jool
+	@Tag = Applied
+}
++PLANETARY_RESOURCE:HAS[#Tag[SrfRockIce]]
+{
+	@PlanetName = Laythe
+	@Tag = Applied
+}
++PLANETARY_RESOURCE:HAS[#Tag[AtmTerra]]
+{
+	@PlanetName = Laythe
+	@Tag = Applied
+}
++PLANETARY_RESOURCE:HAS[#Tag[OcnTerra]]
+{
+	@PlanetName = Laythe
+	@Tag = Applied
+}
++PLANETARY_RESOURCE:HAS[#Tag[SrfIceWater]]
+{
+	@PlanetName = Vall
+	@Tag = Applied
+}
++PLANETARY_RESOURCE:HAS[#Tag[ExoIce]]
+{
+	@PlanetName = Vall
+	@Tag = Applied
+}
 ```
-Laythe has `SrfRockIce, AtmTerra, OcnTerra`; Ike has `SrfRockIce, ExoRock`; and Eeloo has `SrfIceMethane, ExoIce`.
+* Laythe has `SrfRockIce`, `AtmTerra`, `OcnTerra`;
+* Ike has `SrfRockIce`, `ExoRock`;
+* Eeloo has `SrfIceMethane`, `ExoIce`.
 
 When assigning templates, use the filenames (with underscore removed) of the **Atm*** , **Ocn***, **Srf***, **Exo*** configs as seen in the [CRP templates folder](https://github.com/JadeOfMaar/RationalResources/tree/master/GameData/RationalResources/CRP) or the names in code blocks in the table at the top of this page as values for the `@PlanetName` key in the `+PLANETARY_RESOURCE{}` nodes that you set. Each of these files in the CRP folder is a collection of normal `PLANETARY_RESOURCE{}` nodes but tagged and sorted so that they are copied and linked as groups when you use the `+PLANETARY_RESOURCE` operation. This bulk copy of groups of nodes is what leads to the bloat of the ModuleManager.ConfigCache file as warned about in the README.
 
