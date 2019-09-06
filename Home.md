@@ -17,7 +17,7 @@ With some partial respect to realism, this mod drastically reduces the presence 
 With omnipotent Ore being stripped of its Godhood, the [ISRU chains](Resources) are proposed and encouraged for use by seasoned modders. Ore abundance is capped to 5% and its presence chance to 80%. It will be inconvenient for most players... but it will still be around.
 
 # Propulsion
-As of release 0.9.2, this mod provides [nuclear engines](Propulsion) to provide more use of the novelty propellants : **IntakeAtm, LqdAmmonia, LqdCO2, LqdHydrogen, LqdMethane.** These engines also exist to set a baseline for the same if these are created in other mods.
+As of release 0.9.2, this mod provides [nuclear engines](Propulsion) to provide more use of the novelty propellants: **IntakeAtm, LqdAmmonia, LqdCO2, LqdHydrogen, LqdMethane.** These engines also exist to set a baseline for the same if these are created in other mods.
 
 # Compatibility
 Known planet packs that possess their own configurations for this mod:
