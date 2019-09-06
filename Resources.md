@@ -6,6 +6,7 @@ The rocket propellants (**Hydrogen, Oxygen, Methane**) are no longer readily ava
 ## Hydrolox
 **LqdHydrogen + Oxidizer** are produced either through the ❄️ **RR Refrigerator** part, from their respective gas inputs (**Hydrogen, Oxygen**) or through a **Convert-O-Tron** from the input resource **Water**. The Convert-O-Tron does not produce these in gas form from water in order to spare players the truly needless step of refrigerating these resources (again) and preclude the need for converter modules to allow these resources to boil and become their gas forms in order to be used.
 ![Hydrolox A + B](https://i.imgur.com/3NDy1xL.png)
+[Hydrolox complex full view](https://i.imgur.com/3NDy1xL.png)
 
 ## Methalox
 **LqdMethane + Oxidizer** are produced through a **Convert-O-Tron** from the input resources: **LqdHydrogen** and **LqdCO2**. These are in turn, produced from their gas forms **Hydrogen** and **CarbonDioxide** through the ❄️ **RR Refrigerator**.
