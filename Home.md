@@ -22,7 +22,27 @@ As of release 0.9.2, this mod provides [nuclear engines](Propulsion) to provide 
 # Compatibility
 Known planet packs that possess their own configurations for this mod:
 * JNSQ
-* Whirligig World
 
 Planet packs configured from/within this mod:
 * OPM
+
+# Mods
+Rational Resources is split into two mods as of v1.0.0 and features a few pseudo-mods that can be activated by creating the folders for these or declaring them with a `:FOR` pass in ModuleManager.
+
+**Extras/** is not a mod in itself but a collection of optional extra configs for further enriching an ISRU game. It is positioned to exist outside of GameData as its effects are feature creep and not immediately important to the RR experience.
+* **RR_EveLiquidFuelOcean.cfg**: This adds the stock LiquidFuel resource to Eve's ocean and its harvester option to the XM-G50 intake. It is widely suggested and supported that Eve's oceans consist of heavy hydrocarbons useful for rocketry. As no resource exists in stock or CRP which fit this profile, can be refined to produce LiquidFuel, or reasonably exist at a hotter inner rocky world, LiquidFuel itself is placed here.
+* **RR_SSPXr_ContainerTypes.cfg**: This enables all of the resource-bearing parts in Stockalike Station Parts Expansion Redux to hold Rational Resources.
+* **RR_StripStockConverters.cfg**: This removes all of the stock options from the Convert-O-Trons but does not affect the Drill-O-Matics.
+* **RR_TankswitchExtras.cfg**: This defines and applies just one extra tank type to all tanks enabled to use RR tank switch options. It also serves as a template for users to create their own such configs.
+* **RR_TankswitchForSquad.cfg** This is the core of the sub-mod `RationalResourcesSquad` and enables all of the stock fuel tanks to change between LFO, LF, oxidizer, Mono, Structural. Compatibility with Making History is not yet confirmed.
+
+## Core
+`RationalResources` itself is only the resource placement system. It's compatible with both the **Community Resource Pack** and the **Classic Stock** alternative system owned by Angel-125 (maker of the Wild Blue Industries suite) and co-developed by myself. This is where the B9 tank type definitions, and the alteration to the resource selection in SCANsat's UI reside. The scanner parts, the experiment addition to the stock Narrowband Scanner, and OPM compatibility also exist here.
+
+## Bonus
+`RationalResourcesParts` contains all further parts added by Rational Resources (the nuclear jet and rockets, the box converters, clones of the bread tanks, and the exoscoop) and the patches that add options in the stock Convert-O-Trons, add harvester options to the stock XM-G50 intake, the Drill-O-Matics, and make the stock Ore tanks switchable between Ore and several other ISRU input resources. 
+* This mod re-calibrates the small Convert-O-Tron to actually be playable, to  require 600kW of cooling and to operate at 25% the capacity of the large one. The reason it is unplayable is due to a half-baked design decision by RoverDude.
+
+`RationalResourcesSquad` exists within Extras/RR_TankswitchForSquad.cfg and should not be activated otherwise as it will fail and cause B9 Part Switch to throw fatal errors and terminate KSP.
+
+`RationalResourcesEasy` is the definition of "Easy Mode." Enable this in order to keep the full feature set of Rational Resources while avoiding needing to uninstall it or delete portions of it.
