@@ -3,12 +3,12 @@ From the front page. In-config template names are in code blocks and are identic
 | Surface | Ocean | Atmosphere | Unique | Exo (Trace) |
 | --- | --- | --- | --- | --- |
 | Rock `SrfRock` | Terra `OcnTerra` | Default (CO2-rich) `AtmDefault` | Eve `SpecEve` | Rock `ExoRock` |
-| Rock-Metal `SrfRockMetal` | Nitrogen `OcnNitrogen` | Terra `AtmTerra` | Mun `SpecMun` | Ice `ExoIce` |
-| Rock-Ice `SrfRockIce` | Methane `OcnMethane` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | Minmus `SpecMinmus` | |
-| Ice-Water `SrfIceWater` | Ammonia `OcnAmmonia` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | Duna `SpecDuna` | |
-| Ice-Methane `SrfIceMethane` | | Ice-Ammonia `AtmIceAmmonia` | |
-| Ice-Nitrogen `SrfIceNitrogen` | | Ice-Methane `AtmIceMethane` | |
-| | | Ice-Nitrogen `AtmIceNitrogen` | |
+| Silica `SrfSilica` | Nitrogen `OcnNitrogen` | Terra `AtmTerra` | Mun `SpecMun` | Ice `ExoIce` |
+| Rock-Metal `SrfRockMetal` | Methane `OcnMethane` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | Minmus `SpecMinmus` | |
+| Rock-Ice `SrfRockIce` | Ammonia `OcnAmmonia` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | Duna `SpecDuna` | |
+| Ice-Water `SrfIceWater` | | Ice-Ammonia `AtmIceAmmonia` | |
+| Ice-Methane `SrfIceMethane` | | Ice-Methane `AtmIceMethane` | |
+| Ice-Nitrogen `SrfIceNitrogen` | | Ice-Nitrogen `AtmIceNitrogen` | |
 | | | Gas (Jovian) `AtmGasJovian` | |
 | | | Gas (Uranian) `AtmGasUranian` | |
 | | | Star (Population 1) `StarPop1` | |
