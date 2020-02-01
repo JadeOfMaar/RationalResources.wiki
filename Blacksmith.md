@@ -29,9 +29,9 @@ Upgrade options. Unlockables, not allowed to switch in flight. The lab part must
 ![Upgrade-able facility](https://i.imgur.com/taYAkPm.jpg)
 
 ## Clients
-"Clients" in this context refers to drafted or current use cases for parts that hold non-transferable resources that can be used with Blacksmith and the RRWork resource:
+"Clients" in this context refers to drafted or current use cases for parts that hold non-transferable resources and will benefit from using the RRWork resource, and for parts that can otherwise be used with Blacksmith to add gameplay value:
 * **Heatshields**: Refilling Ablator. This occurs at a very slow pace.
 * **Nuclear reactors**: Refilling nuclear fuel and possibly but much less likely, removing nuclear waste. This would happen at a fast pace. Unfortunately this seems like it could get messy very fast without a plugin so it may not happen.
 * **Solid rockets**: Refilling devices that use SolidFuel. While there are players who manage some form of SRB re-usability program, it is beyond me if and how they can reuse an SRB as an engine when an SRB cannot be shutdown.
 * **Thermo-electrics**: Expecting that the ThermalPower supply will largely go unused once an operation that needed it is finished, parts may happen that can sip on the remaining power and produce much more total ElectricCharge than was invested to prime the Blacksmith furnace.
-* **Unnamed**: Expecting parts that may consume pseudo or interim "chemicals" produced along with Work.
+* **Untitled**: Expecting parts that may consume pseudo or interim "chemicals" produced along with Work.
