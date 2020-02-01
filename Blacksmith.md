@@ -1,4 +1,3 @@
-# Blacksmith
 This is an **Extras/** feature added in version 1.1 of Rational Resources. It makes use of one of the two unused decks of the stock science lab and adds to any mod part that contains a science converter module.
 The blacksmith serves as a small-scale, specialized factory meant for servicing certain parts (primarily: restoring resources on reusable parts which hold non-transferable resources).
 
@@ -31,5 +30,8 @@ Upgrade options. Unlockables, not allowed to switch in flight. The lab part must
 
 ## Clients
 "Clients" in this context refers to drafted or current use cases for parts that hold non-transferable resources that can be used with Blacksmith and the RRWork resource:
-* Heatshields (Refilling Ablator. This occurs at a very slow pace.)
-* Nuclear reactors (Refilling nuclear fuel and possibly but much less likely, removing nuclear waste. This would happen at a fast pace. Unfortunately this seems like it could get messy very fast without a plugin so it may not happen.)
+* **Heatshields**: Refilling Ablator. This occurs at a very slow pace.
+* **Nuclear reactors**: Refilling nuclear fuel and possibly but much less likely, removing nuclear waste. This would happen at a fast pace. Unfortunately this seems like it could get messy very fast without a plugin so it may not happen.
+* **Solid rockets**: Refilling devices that use SolidFuel. While there are players who manage some form of SRB re-usability program, it is beyond me if and how they can reuse an SRB as an engine when an SRB cannot be shutdown.
+* **Thermo-electrics**: Expecting that the ThermalPower supply will largely go unused once an operation that needed it is finished, parts may happen that can sip on the remaining power and produce much more total ElectricCharge than was invested to prime the Blacksmith furnace.
+* **Unnamed**: Expecting parts that may consume pseudo or interim "chemicals" produced along with Work.
