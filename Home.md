@@ -30,6 +30,9 @@ Planet packs configured from/within this mod:
 Rational Resources is split into two mods as of v1.0.0 and features a few pseudo-mods or sub-mods, purpose-built for special use cases.
 
 **Extras/** is not a mod in itself but a collection of optional extra configs for further enriching an ISRU game. It is positioned to exist outside of GameData as its effects are feature creep and not immediately important to the RR experience.
+* **RR_Blacksmith.cfg**: This takes advantage of the two unused decks in the stock science lab, installing a "furnace" and providing a system for filling non-transferrable resources into the parts that hold them. It has its own [wiki page](Blacksmith) and initially only supports the following two resources. More may be added but won't be listed here:
+  * Ablator (For trans-atmospheric vessels that try to reuse their heatshields);
+  * SolidFuel (As an option for Extraplanetary Launchpads users. SRBs are spawned empty).
 * **RR_EveLiquidFuelOcean.cfg**: This adds the stock LiquidFuel resource to Eve's ocean and its harvester option to the XM-G50 intake. It is widely suggested and supported that Eve's oceans consist of heavy hydrocarbons useful for rocketry. As no resource exists in stock or CRP which fit this profile, can be refined to produce LiquidFuel, or reasonably exist at a hotter inner rocky world, LiquidFuel itself is placed here.
 * **RR_SSPXr_ContainerTypes.cfg**: This enables all of the resource-bearing parts in Stockalike Station Parts Expansion Redux to hold Rational Resources.
 * **RR_StripStockConverters.cfg**: This removes all of the stock options from the Convert-O-Trons but does not affect the Drill-O-Matics.
