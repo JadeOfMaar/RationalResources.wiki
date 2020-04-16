@@ -6,11 +6,13 @@ From the front page. In-config template names are in code blocks and are identic
 | Silica `SrfSilica` | Nitrogen `OcnNitrogen` | Terra `AtmTerra` | Mun `SpecMun` | Ice `ExoIce` |
 | Rock-Metal `SrfRockMetal` | Methane `OcnMethane` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | Minmus `SpecMinmus` | |
 | Rock-Ice `SrfRockIce` | Ammonia `OcnAmmonia` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | Duna `SpecDuna` | |
-| Ice-Water `SrfIceWater` | | Ice-Ammonia `AtmIceAmmonia` | |
+| Ice-Water `SrfIceWater` | Lava `OcnLava` | Ice-Ammonia `AtmIceAmmonia` | |
 | Ice-Methane `SrfIceMethane` | | Ice-Methane `AtmIceMethane` | |
 | Ice-Nitrogen `SrfIceNitrogen` | | Ice-Nitrogen `AtmIceNitrogen` | |
 | | | Gas (Jovian) `AtmGasJovian` | |
 | | | Gas (Uranian) `AtmGasUranian` | |
+| | | Gas (Class II) `AtmGasII` | |
+| | | Gas (Class III) `AtmGasIII` | |
 | | | Star (Population 1) `StarPop1` | |
 | | | Star (Population 2) `StarPop2` | |
 | | | Star (Population 3) `StarPop3` | |
@@ -22,7 +24,7 @@ Each celestial has at least one template assigned to it. This template is either
 Primarily arranged by innermost (top) to outermost (bottom). Equivalently: the `Rock*` ranges apply between Mercury through the real Asteroid Belt, and Moho through Dres; the `Ice*` range applies to most moons of gas giants and any dwarf planets beyond them. Innermost planets can safely be expected to be richest in metals, radio-actives, and silicates, meanwhile, proceeding outwards. hydrates, water and finally nitrogen become most abundant.
 
 ## Ocean
-Ocean templates shouldn't need any introduction or elaboration. As per the available templates, the (current) expected ocean types are limited to Water, Ammonia, Methane and Nitrogen. These templates all include some measure of Water and may also include traces of other cryogenic liquid resources. More templates may come.
+Ocean templates shouldn't need any introduction or elaboration. As per the available templates, the current ocean types, apart from Lava, are limited to Water, Ammonia, Carbon Dioxide, Methane and Nitrogen. This bunch includes some measure of Water and may also include traces of other cryogenic liquid resources. The lava template contains largely Rock, Carbonaceus, Metal and rare goods which can have a unique and strong appeal to miners. More templates may come.
 
 ## Atmosphere
 The solid world atmosphere templates are listed from innermost to outermost, however, exceptions can easily exist. It should be noted that the ice series atmospheres are misnomers (except for Nitrogen): the resource that they are named for has frozen out of them and is no longer present. That resource should be accessible in the ground if the assigned surface template matches it.
@@ -33,6 +35,9 @@ The solid world atmosphere templates are listed from innermost to outermost, how
 * **Ice-Ammonia** has the most diverse resource presence of the outer/colder planet atmo classes, seconded by **Ice-Water (Thick)**. As a misnomer, the Ammonia presence is actually nearly 0, but redeems itself with a modest presence of CO2 and Methane. The **Ice-Methane, Ice-Nitrogen** atmospheres are very bare with everything but Hydrogen having frozen out of them.
 * **Gas (Jovian)** for warm-colored gas giants has fair Ammonia presence. Trace amounts of other resources do apply. This template includes its own exosphere configuration so no `Exo*` templates should be applied to a gas giant.
 * **Gas (Uranian)** for cool-colored gas giants has an equally fair Methane presence. Trace amounts of other resources do apply. This template includes its own exosphere configuration so no `Exo*` templates should be applied to a gas giant.
+* **Gas (Class II)** for remarkably white colored gas giants (see: [Sudarsky's Classification](https://en.wikipedia.org/wiki/Sudarsky%27s_gas_giant_classification)) with no discern-able Ammonia presence but a notable Water presence.
+* **Gas (Class III)** for cloudless and oversized (Jovian mass) ice giants (see: [Sudarsky's Classification](https://en.wikipedia.org/wiki/Sudarsky%27s_gas_giant_classification)). They possess slightly more Hydrogen and much less of color-absorbent materials.
+
 ### Star Population 
 `StarPop*` series templates both fill a star's atmospheres and are exosphere templates, filling a band in "low star orbit" with *several* resources. These templates are built upon [Metallicity](https://en.wikipedia.org/wiki/Metallicity) and bring emphasis to the age of the universe when the configured star formed. Counter-intuitively, a higher number means a younger universe and likely an older star. 
 
@@ -42,6 +47,9 @@ Given the concept of Metallicity, some restrictions should be obeyed when config
 
 ## Exosphere
 These provide only exosphere bands-- resources that can be harvested while orbiting or landed at an airless world. These are not restricted for use to airless worlds but there may be little point to applying them to worlds with atmo and should not be applied to stars or gas giants. **Exo-Rock** is for rocky airless worlds, namely Moho, while **Exo-Ice** is for airless ice worlds.
+
+These atmosphere templates include exosphere templates: **AtmDefault, AtmIceWaterThick, AtmTerra, StarPop***. The planetary atmosphere templates typically contain just Helium, Nitrogen, Oxygen and Water, but the star templates introduce exo bands filled with many of the resources that can be found in planetary atmospheres, with respect to Metallicity, and consequently making it more worthwhile to bring orbital resource scanners and harvesters into low orbit of any star.
+
 
 ## Unique
 Because KSP's default planets are odd-balls, some of them have custom specific templates.
@@ -101,4 +109,7 @@ To assign templates to a celestial body, simply look here: [SetTemplates_Planeta
 
 When assigning templates, use the filenames (with underscore removed) of the **Atm*** , **Ocn***, **Srf***, **Exo*** configs as seen in the [CRP templates folder](https://github.com/JadeOfMaar/RationalResources/tree/master/GameData/RationalResources/CRP) or the names in code blocks in the table at the top of this page as values for the `#Tag` key in the `:HAS` block of the `+PLANETARY_RESOURCE{}` nodes that you set. Each of these files in the CRP folder is a collection of normal `PLANETARY_RESOURCE{}` nodes but tagged and sorted so that they are copied and linked as groups when you use the `+PLANETARY_RESOURCE` operation. This bulk copy of groups of nodes is what leads to the bloat of the ModuleManager.ConfigCache file as warned about in the README.
 
-`RationalResourcesOverride` is a placeholder mod that must be initialized by creating a folder with this name within `GameData/` or by setting an MM pass containing `:FOR[RationalResourcesOverride]`. When this is activated, Kerbin and Sun will not recieve this mod's default templates. This allows for the conditions where a planet mod changes Kerbin and Sun drastically and the default templates no longer fit them.
+
+`RationalResourcesAU` is a placeholder mod that must be initialized by creating a folder with this name within `GameData/` or by setting an MM pass containing `:FOR[RationalResourcesAU]`. When this is activated, none of the stock planet templates will be observed by ModuleManager, saving on bloat. This option is provided for planet mods that rename or remove all of the stock planets.
+
+`RationalResourcesOverride` is a placeholder mod that must be initialized by creating a folder with this name within `GameData/` or by setting an MM pass containing `:FOR[RationalResourcesOverride]`. When this is activated, Kerbin and Sun will not receive this mod's default templates. This allows for the conditions where a planet mod changes Kerbin and Sun drastically and the default templates no longer fit them.
