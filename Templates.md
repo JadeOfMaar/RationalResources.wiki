@@ -48,7 +48,7 @@ Given the concept of Metallicity, some restrictions should be obeyed when config
 ## Exosphere
 These provide only exosphere bands-- resources that can be harvested while orbiting or landed at an airless world. These are not restricted for use to airless worlds but there may be little point to applying them to worlds with atmo and should not be applied to stars or gas giants. **Exo-Rock** is for rocky airless worlds, namely Moho, while **Exo-Ice** is for airless ice worlds.
 
-These atmosphere templates include exosphere templates: **AtmDefault, AtmIceWaterThick, AtmTerra, StarPop***. The planetary atmosphere templates typically contain just Helium, Nitrogen, Oxygen and Water, but the star templates introduce exo bands filled with many of the resources that can be found in planetary atmospheres, with respect to Metallicity, and consequently making it more worthwhile to bring orbital resource scanners and harvesters into low orbit of any star.
+These atmosphere templates include exosphere templates: **AtmDefault, AtmIceWaterThick, AtmTerra, StarPop***. The planetary atmosphere templates typically contain just some combination of, but never most of these at once (Carbon Dioxide, Helium3, Nitrogen, Oxygen, Rock, Water), but the star templates introduce exo bands filled with nearly all of the resources that can be found in the atmospheres of solid worlds and gas giants, and exotics such as Antimatter, with respect to Metallicity, and consequently making it much more worthwhile to bring orbital resource scanners and harvesters into low orbit of any star.
 
 
 ## Unique
