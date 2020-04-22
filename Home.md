@@ -24,6 +24,7 @@ Known planet packs that possess their own configurations for this mod:
 * JNSQ
 
 Planet packs configured from/within this mod:
+* Beyond Home
 * OPM
 
 # Mods
