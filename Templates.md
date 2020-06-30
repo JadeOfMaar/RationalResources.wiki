@@ -4,10 +4,11 @@ From the front page. In-config template names are in code blocks and are identic
 | --- | --- | --- | --- | --- |
 | Rock `SrfRock` | Terra `OcnTerra` | Default (CO2-rich) `AtmDefault` | Eve `SpecEve` | Rock `ExoRock` |
 | Silica `SrfSilica` | Nitrogen `OcnNitrogen` | Terra `AtmTerra` | Mun `SpecMun` | Ice `ExoIce` |
-| Rock-Metal `SrfRockMetal` | Methane `OcnMethane` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | Minmus `SpecMinmus` | |
-| Rock-Ice `SrfRockIce` | Ammonia `OcnAmmonia` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | Duna `SpecDuna` | |
-| Ice-Water `SrfIceWater` | Lava `OcnLava` | Ice-Ammonia `AtmIceAmmonia` | |
-| Ice-Methane `SrfIceMethane` | | Ice-Methane `AtmIceMethane` | |
+| Volcanic `SrfVulcan` | Methane `OcnMethane` | Volcanic `AtmVulcan` | Minmus `SpecMinmus` | |
+| Rock-Metal `SrfRockMetal` | Ammonia `OcnAmmonia` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | Duna `SpecDuna` | |
+| Rock-Ice `SrfRockIce` | Lava `OcnLava` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | | |
+| Ice-Water `SrfIceWater` | Warm Mud `OcnMudWarm` | Ice-Ammonia `AtmIceAmmonia` | |
+| Ice-Methane `SrfIceMethane` | Frozen Mud `OcnMudCold` | Ice-Methane `AtmIceMethane` | |
 | Ice-Nitrogen `SrfIceNitrogen` | | Ice-Nitrogen `AtmIceNitrogen` | |
 | | | Gas (Jovian) `AtmGasJovian` | |
 | | | Gas (Uranian) `AtmGasUranian` | |
@@ -25,11 +26,14 @@ Primarily arranged by innermost (top) to outermost (bottom). Equivalently: the `
 
 ## Ocean
 Ocean templates shouldn't need any introduction or elaboration. As per the available templates, the current ocean types, apart from Lava, are limited to Water, Ammonia, Carbon Dioxide, Methane and Nitrogen. This bunch includes some measure of Water and may also include traces of other cryogenic liquid resources. The lava template contains largely Rock, Carbonaceus, Metal and rare goods which can have a unique and strong appeal to miners. More templates may come.
+* **Warm Mud** applies to planets which would at first fit the **Terra** template but whose lakes and oceans are heavily stained with loose dirt, rock etc from the crust.
+* **Cold Mud** applies to ice worlds whose lakes and oceans are heavily stained by materials that have frozen and fallen from the atmosphere, and loose crustal material.
 
 ## Atmosphere
 The solid world atmosphere templates are listed from innermost to outermost, however, exceptions can easily exist. It should be noted that the ice series atmospheres are misnomers (except for Nitrogen): the resource that they are named for has frozen out of them and is no longer present. That resource should be accessible in the ground if the assigned surface template matches it.
 * **Default** is primarily CO2 with a side of Nitrogen, Hydrogen and potentially Water. It is an interpretation of the most likely atmosphere combination to be found at exoplanets.
 * **Terra** is the breathable/homeworld class.
+* **Vulcan** applies to highly volcanic worlds. There is a small Oxygen and Water presence but it is primarily Nitrogen and CO2. There is no actual Sulfur presence as no popular mod uses the Sulfur resource itself.
 * **Ice-Water (Thick Atmosphere)** is primarily Nitrogen with a fair presence of CO2 and Methane. Its use case is for Laythe-like worlds that are not breathable.
 * **Ice-Water (Thin Atmosphere)** is primarily CO2 (where all the light gases have been stripped by solar wind and the body's magnetosphere was insufficient to hold onto them). Trace Oxygen is present but Nitrogen is absent. Its use case is for exotic, un-breathable, and possibly threatening ocean worlds or failed Terras on the verge of becoming air-less.
 * **Ice-Ammonia** has the most diverse resource presence of the outer/colder planet atmo classes, seconded by **Ice-Water (Thick)**. As a misnomer, the Ammonia presence is actually nearly 0, but redeems itself with a modest presence of CO2 and Methane. The **Ice-Methane, Ice-Nitrogen** atmospheres are very bare with everything but Hydrogen having frozen out of them.
