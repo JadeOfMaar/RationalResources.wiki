@@ -49,7 +49,9 @@ An opt-in system, provided by the Extras/ optional config `RR_NuclearFamily.cfg`
 
 # SolidFuel RamJet
 ![SolidFuel RamJet](https://i.imgur.com/ttHHBK1.jpg)
-* **RR SFRJ "ThunderPunch"**: A clone of the RT-10 "Hammer" SRB with a re-textured Mk1 LiquidFuel Fuselage welded on. It does not hold as much SolidFuel as may be expected due to having an annular intake and central shaft that moves up and down to control airflow into and around the combustion space. As a solid rocket, its minimum thrust is non-zero, however, it can be started and restarted by controlled shock heating at the intake and the resultant ablation of the fuel. This same process causes the rocket to be inoperable at speeds under Mach 1.
+* **RR SFRJ "ThunderPunch"**: A clone of the RT-10 "Hammer" SRB with a re-textured Mk1 LiquidFuel Fuselage welded on. It does not hold as much SolidFuel as may be expected due to having an annular intake and central shaft that moves up and down to control airflow into and around the combustion space. As a solid rocket, its minimum thrust is non-zero, however, it can be started and restarted by controlled shock heating at the intake and the resultant ablation of the fuel. This same process causes the rocket to be inoperable at speeds under Mach 1. As an air-augmented rocket, it gains great efficiency by using ram air effect to aid in combustion and efficient use of the atmosphere rather than fighting the atmosphere to move forward. 
+
+> ⚠️ Due to the use of hot air for ablation and ignition, and being restart-able, it is presumed that the SolidFuel in an SFRJ does not contain its own Oxidizer so such an engine cannot be used on Eve and Duna. An air-augmented solid rocket, however, does not depend on Oxygen and so has its own Oxidizer, and cannot be shut off.
 
 | Velocity Mode | Propellants | Thrust (Min, Peak) | Isp | Cruise Speed | Mach Limit |
 | -- | -- | -- | -- | -- | -- |
