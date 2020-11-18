@@ -6,17 +6,25 @@ From the front page. In-config template names are in code blocks and are identic
 | Silica `SrfSilica` | Nitrogen `OcnNitrogen` | Terra `AtmTerra` | Mun `SpecMun` | Ice `ExoIce` |
 | Volcanic `SrfVulcan` | Methane `OcnMethane` | Volcanic `AtmVulcan` | Minmus `SpecMinmus` | |
 | Rock-Metal `SrfRockMetal` | Ammonia `OcnAmmonia` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | Duna `SpecDuna` | |
-| Rock-Ice `SrfRockIce` | Lava `OcnLava` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | | |
+| Rock-Ice `SrfRockIce` | Lava `OcnLava` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | Neidon `SpecNeidon` | |
 | Ice-Water `SrfIceWater` | Warm Mud `OcnMudWarm` | Ice-Ammonia `AtmIceAmmonia` | |
 | Ice-Methane `SrfIceMethane` | Frozen Mud `OcnMudCold` | Ice-Methane `AtmIceMethane` | |
 | Ice-Nitrogen `SrfIceNitrogen` | | Ice-Nitrogen `AtmIceNitrogen` | |
+| | | Oxygen `AtmOxygen` | |
+| | | Gas (Helium) `AtmGasHelium` | |
 | | | Gas (Jovian) `AtmGasJovian` | |
 | | | Gas (Uranian) `AtmGasUranian` | |
 | | | Gas (Class II) `AtmGasII` | |
 | | | Gas (Class III) `AtmGasIII` | |
+| | | Gas (Class IV) `AtmGasIV` | |
 | | | Star (Population 1) `StarPop1` | |
 | | | Star (Population 2) `StarPop2` | |
 | | | Star (Population 3) `StarPop3` | |
+| | | Star (Dying Red Giant) `StarDyingRedGiant` | |
+| | | Star (Carbon) `StarCarbon` | |
+| | | Star (Neutron) `StarNeutron` | |
+| | | Black Hole `BlackHole` | |
+| | | Worm Hole `WormHole` | |
 
 Each celestial body that is configured by Rational Resources is configured according to its expected composition class if it existed in a realistic universe. These classes are primarily influenced by the distance of the celestial from its star (if not a star) but are easily affected by variables, particularly, whether a given planet pack maker has chosen a given planet to be an odd-ball.
 
