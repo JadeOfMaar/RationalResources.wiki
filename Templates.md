@@ -78,7 +78,7 @@ These provide only exosphere bands-- resources that can be harvested while orbit
 * **Exo-Rock** is for rocky airless worlds, namely Moho. It always adds Carbon Dioxide, Helium and Rock to near space with a chance of Oxygen and Water.
 * **Exo-Ice** is for airless ice worlds. It always adds Water, with a chance of Carbon Dioxide, Helium and Nitrogen.
 
-These atmosphere templates include exosphere templates: **AtmDefault, AtmIceWaterThick, AtmTerra, StarPop***. The planetary atmosphere templates typically contain just some combination of, but never most of these at once (Carbon Dioxide, Helium3, Nitrogen, Oxygen, Rock, Water), but the star templates introduce exo bands filled with nearly all of the resources that can be found in the atmospheres of solid worlds and gas giants, and exotics such as Antimatter, with respect to Metallicity, and consequently making it much more worthwhile to bring orbital resource scanners and harvesters into low orbit of any star.
+These atmosphere templates include exosphere templates: **AtmDefault, AtmIceWaterThick, AtmTerra, StarPop(x), Atm_Gas(x), Atm_Oxygen, Atm_Sulfur** but these do not: **Atm_IceWaterThin, Atm_IceAmmonia, Atm_IceMethane, Atm_IceNitrogen**. The planetary atmosphere templates typically contain just some combination of, but never most of these at once (Carbon Dioxide, Helium3, Nitrogen, Oxygen, Rock, Water), but the star templates introduce exo bands filled with nearly all of the resources that can be found in the atmospheres of solid worlds and gas giants, and exotics such as Antimatter, with respect to Metallicity, and consequently making it much more worthwhile to bring orbital resource scanners and harvesters into low orbit of any star.
 
 
 ## Unique
