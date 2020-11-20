@@ -9,9 +9,9 @@ From the front page. In-config template names are in code blocks and are identic
 | Rock-Ice `SrfRockIce` | Lava `OcnLava` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | Neidon `SpecNeidon` | |
 | Ice-Water `SrfIceWater` | Warm Mud `OcnMudWarm` | Ice-Ammonia `AtmIceAmmonia` | |
 | Ice-Methane `SrfIceMethane` | Frozen Mud `OcnMudCold` | Ice-Methane `AtmIceMethane` | |
-| Ice-Nitrogen `SrfIceNitrogen` | | Ice-Nitrogen `AtmIceNitrogen` | |
-| | | Oxygen `AtmOxygen` | |
-| | | Gas (Helium) `AtmGasHelium` | |
+| Ice-Nitrogen `SrfIceNitrogen` | Oxygen (Pure) `OcnOxygen` | Ice-Nitrogen `AtmIceNitrogen` | |
+| | Oxygen (+N2) `OcnOxygenN` | Oxygen `AtmOxygen` | |
+| | Oxygen (+CO2) `OcnOxygenC` | Gas (Helium) `AtmGasHelium` | |
 | | | Gas (Jovian) `AtmGasJovian` | |
 | | | Gas (Uranian) `AtmGasUranian` | |
 | | | Gas (Class II) `AtmGasII` | |
@@ -36,6 +36,9 @@ Primarily arranged by innermost (top) to outermost (bottom). Equivalently: the `
 Ocean templates shouldn't need any introduction or elaboration. As per the available templates, the current ocean types, apart from Lava, are limited to Water, Ammonia, Carbon Dioxide, Methane and Nitrogen. This bunch includes some measure of Water and may also include traces of other cryogenic liquid resources. The lava template contains largely Rock, Carbonaceus, Metal and rare goods which can have a unique and strong appeal to miners. More templates may come.
 * **Warm Mud** applies to planets which would at first fit the **Terra** template but whose lakes and oceans are heavily stained with loose dirt, rock etc from the crust.
 * **Cold Mud** applies to ice worlds whose lakes and oceans are heavily stained by materials that have frozen and fallen from the atmosphere, and loose crustal material.
+* **Oxygen** applies to the truly rare/exceptional body which happens to be able to achieve ownership of lakes or seas of Liquid Oxygen. The pure Oxygen template is expected to be used on worlds that have either no atmosphere, a Helium atmosphere or a pure Oxygen atmosphere.
+* **OxygenN** adds a significant fraction of Nitrogen presence to the ocean. This template is expected to be used when the body has a Nitrogen atmosphere but by owning an Oxygen ocean, part of the atmosphere sublimates.
+* **OxygenC** adds a significant fraction of Carbon Dioxide and traces of other resources to the ocean. This template is expected to be used when the body has a Carbon Dioxide atmosphere but by owning an Oxygen ocean, part of the atmosphere sublimates.
 
 ## Atmosphere
 The solid world atmosphere templates are listed from innermost to outermost, however, exceptions can easily exist. It should be noted that the ice series atmospheres are misnomers (except for Nitrogen): the resource that they are named for has frozen out of them and is no longer present. That resource should be accessible in the ground if the assigned surface template matches it.
@@ -45,20 +48,35 @@ The solid world atmosphere templates are listed from innermost to outermost, how
 * **Ice-Water (Thick Atmosphere)** is primarily Nitrogen with a fair presence of CO2 and Methane. Its use case is for Laythe-like worlds that are not breathable.
 * **Ice-Water (Thin Atmosphere)** is primarily CO2 (where all the light gases have been stripped by solar wind and the body's magnetosphere was insufficient to hold onto them). Trace Oxygen is present but Nitrogen is absent. Its use case is for exotic, un-breathable, and possibly threatening ocean worlds or failed Terras on the verge of becoming air-less.
 * **Ice-Ammonia** has the most diverse resource presence of the outer/colder planet atmo classes, seconded by **Ice-Water (Thick)**. As a misnomer, the Ammonia presence is actually nearly 0, but redeems itself with a modest presence of CO2 and Methane. The **Ice-Methane, Ice-Nitrogen** atmospheres are very bare with everything but Hydrogen having frozen out of them.
+* **Oxygen** is an odd-ball configuration, highly unlikely to happen. It is 90% Oxygen with only traces of a small number of other resources. This template is not for use on gas giants.
+* **Gas (Helium)** for the unlikely gas giant composed primarily of Helium. Its primary traces are Hydrogen and Carbon Dioxide.
 * **Gas (Jovian)** for warm-colored gas giants has fair Ammonia presence. Trace amounts of other resources do apply. This template includes its own exosphere configuration so no `Exo*` templates should be applied to a gas giant.
 * **Gas (Uranian)** for cool-colored gas giants has an equally fair Methane presence. Trace amounts of other resources do apply. This template includes its own exosphere configuration so no `Exo*` templates should be applied to a gas giant.
 * **Gas (Class II)** for remarkably white colored gas giants (see: [Sudarsky's Classification](https://en.wikipedia.org/wiki/Sudarsky%27s_gas_giant_classification)) with no discern-able Ammonia presence but a notable Water presence.
 * **Gas (Class III)** for cloudless and oversized (Jovian mass) ice giants (see: [Sudarsky's Classification](https://en.wikipedia.org/wiki/Sudarsky%27s_gas_giant_classification)). They possess slightly more Hydrogen and much less of color-absorbent materials.
+* **Gas (Class IV)** for particularly dark (low albedo) and highly metal gas giants. Resources that are observed in the Gas Class III template are less abundant here. Unfortunately, the resources unique to an actual Class IV gas giant are typically only found in crustal form (mainly metals) in-game or are only worth the attention of KSPI users (namely Carbon Monoxide). There is a notable abundance of Nitrogen, however.
+
+## Stars
+### Star Classes
+The following templates apply to unique stars.
+.
+* **Hole (Black)** introduces an extreme Antimatter presence and a moderate presence of Hydrogen and Deuterium to black holes. This template adds to incentive to visit them. This template should not be added to super-massive black holes due to the stock bug mentioned above.
+* **Hole (Worm)** primarily adds a small ExoticMatter presence to worm holes. Other trace resources can be found around them. Be careful not to get too ambitious farming the worm hole. Your craft may fall in to the other side.
+* **Star (Carbon)** for Carbon Stars. These feature a high abundance of Carbon Dioxide within and beyond their atmospheres, and particularly strong resource abundances in space near them due to their age.
+* **Star (Dying Red Giant)** for, well, dying red giant stars. Their exospheres may be un-playable or extremely unbalanced due to a stock limitation of how wide a resource band can get. Stars of this type are only known to occur in the planet pack, Galaxies Unbound
+* **Star (Neutron)** is mostly identical to the Black Hole template, but has subtle differences, including an additional ExoticMatter presence.
 
 ### Star Population 
 `StarPop*` series templates both fill a star's atmospheres and are exosphere templates, filling a band in "low star orbit" with *several* resources. These templates are built upon [Metallicity](https://en.wikipedia.org/wiki/Metallicity) and bring emphasis to the age of the universe when the configured star formed. Counter-intuitively, a higher number means a younger universe and likely an older star. 
 
 Given the concept of Metallicity, some restrictions should be obeyed when configuring a star:
-* Most if not all planet packs that exist in the "current day/contemporary age" timeframe should only ever use **Population 1** `StarPop1`.
-* Exceptions that do exist and would be encouraged to use **Population 2 or 3** are any planet pack that presents a star system which is incredibly old and incredibly far from the homeworld, and any planet pack that turns back time such as [Before Kerbin](https://forum.kerbalspaceprogram.com/index.php?/topic/164477-*/), made by [Gameslinx](https://github.com/Gameslinx).
+* Most if not all planet packs that exist in the "current day/contemporary age" time frame should only ever use **Population 1** `StarPop1`.
+* Exceptions that do exist and would be encouraged to use **Population 2 or 3** are any planet pack that presents a star system which is incredibly old and incredibly far from the homeworld, and any planet pack that turns back time such as [Before Kerbin](https://forum.kerbalspaceprogram.com/index.php?/topic/164477-*/), made by [Linx](https://github.com/Gameslinx).
 
 ## Exosphere
-These provide only exosphere bands-- resources that can be harvested while orbiting or landed at an airless world. These are not restricted for use to airless worlds but there may be little point to applying them to worlds with atmo and should not be applied to stars or gas giants. **Exo-Rock** is for rocky airless worlds, namely Moho, while **Exo-Ice** is for airless ice worlds.
+These provide only exosphere bands-- resources that can be harvested while orbiting or landed at an airless world. These are not restricted for use to airless worlds but there may be little point to applying them to worlds with atmo and should not be applied to stars or gas giants. 
+* **Exo-Rock** is for rocky airless worlds, namely Moho. It always adds Carbon Dioxide, Helium and Rock to near space with a chance of Oxygen and Water.
+* **Exo-Ice** is for airless ice worlds. It always adds Water, with a chance of Carbon Dioxide, Helium and Nitrogen.
 
 These atmosphere templates include exosphere templates: **AtmDefault, AtmIceWaterThick, AtmTerra, StarPop***. The planetary atmosphere templates typically contain just some combination of, but never most of these at once (Carbon Dioxide, Helium3, Nitrogen, Oxygen, Rock, Water), but the star templates introduce exo bands filled with nearly all of the resources that can be found in the atmospheres of solid worlds and gas giants, and exotics such as Antimatter, with respect to Metallicity, and consequently making it much more worthwhile to bring orbital resource scanners and harvesters into low orbit of any star.
 
