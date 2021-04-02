@@ -5,13 +5,16 @@ From the front page. In-config template names are in code blocks and are identic
 | Rock `SrfRock` | Terra `OcnTerra` | Default (CO2-rich) `AtmDefault` | Eve `SpecEve` | Rock `ExoRock` |
 | Silica `SrfSilica` | Nitrogen `OcnNitrogen` | Terra `AtmTerra` | Mun `SpecMun` | Ice `ExoIce` |
 | Volcanic `SrfVulcan` | Methane `OcnMethane` | Volcanic `AtmVulcan` | Minmus `SpecMinmus` | |
-| Rock-Metal `SrfRockMetal` | Ammonia `OcnAmmonia` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | Duna `SpecDuna` | |
-| Rock-Ice `SrfRockIce` | Lava `OcnLava` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | Neidon `SpecNeidon` | |
-| Ice-Water `SrfIceWater` | Warm Mud `OcnMudWarm` | Ice-Ammonia `AtmIceAmmonia` | |
-| Ice-Methane `SrfIceMethane` | Frozen Mud `OcnMudCold` | Ice-Methane `AtmIceMethane` | |
-| Ice-Nitrogen `SrfIceNitrogen` | Oxygen (Pure) `OcnOxygen` | Ice-Nitrogen `AtmIceNitrogen` | |
-| | Oxygen (+N2) `OcnOxygenN` | Oxygen `AtmOxygen` | |
-| | Oxygen (+CO2) `OcnOxygenC` | Gas (Helium) `AtmGasHelium` | |
+| Rock-Metal `SrfRockMetal` | Ammonia `OcnAmmonia` | Steam (Pure) `AtmSteam` | Duna `SpecDuna` | |
+| Rock-Ice `SrfRockIce` | Lava `OcnLava` | Steam (+CO2) `AtmSteamC` | Neidon `SpecNeidon` | |
+| Ice-Water `SrfIceWater` | Warm Mud `OcnMudWarm` | Steam (+N2) `AtmSteamN` | |
+| Ice-Methane `SrfIceMethane` | Frozen Mud `OcnMudCold` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | |
+| Ice-Nitrogen `SrfIceNitrogen` | Oxygen (Pure) `OcnOxygen` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | |
+| | Oxygen (+N2) `OcnOxygenN` | Ice-Ammonia `AtmIceAmmonia` | |
+| | Oxygen (+CO2) `OcnOxygenC` | Ice-Methane `AtmIceMethane` | |
+| | | Ice-Nitrogen `AtmIceNitrogen` | |
+| | | Oxygen `AtmOxygen` | |
+| | | Gas (Helium) `AtmGasHelium` | |
 | | | Gas (Jovian) `AtmGasJovian` | |
 | | | Gas (Uranian) `AtmGasUranian` | |
 | | | Gas (Class II) `AtmGasII` | |
@@ -44,9 +47,12 @@ Ocean templates shouldn't need any introduction or elaboration. As per the avail
 The solid world atmosphere templates are listed from innermost to outermost, however, exceptions can easily exist. It should be noted that the ice series atmospheres are misnomers (except for Nitrogen): the resource that they are named for has frozen out of them and is no longer present. That resource should be accessible in the ground if the assigned surface template matches it.
 * **Default** is primarily CO2 with a side of Nitrogen, Hydrogen and potentially Water. It is an interpretation of the most likely atmosphere combination to be found at exoplanets.
 * **Terra** is the breathable/homeworld class.
-* **Vulcan** applies to highly volcanic worlds. There is a small Oxygen and Water presence but it is primarily Nitrogen and CO2. There is no actual Sulfur presence as no popular mod uses the Sulfur resource itself.
-* **Ice-Water (Thick Atmosphere)** is primarily Nitrogen with a fair presence of CO2 and Methane. Its use case is for Laythe-like worlds that are not breathable.
-* **Ice-Water (Thin Atmosphere)** is primarily CO2 (where all the light gases have been stripped by solar wind and the body's magnetosphere was insufficient to hold onto them). Trace Oxygen is present but Nitrogen is absent. Its use case is for exotic, un-breathable, and possibly threatening ocean worlds or failed Terras on the verge of becoming air-less.
+* **Vulcan** applies to highly volcanic worlds. There is a small Oxygen and Water presence but it is primarily Nitrogen and CO2. There is no actual Sulfur presence as no popular mod uses the resources for it or its compounds.
+* **Steam** is near entirely water vapor with marginally abundant Oxygen within. Not enough to consider the atmosphere breathable. This and its variants include an exosphere template mainly featuring escaping Hydrogen.
+* **SteamC** is half water vapor and half CO2. It has the least O2 and slightly more Methane.
+* **SteamN** is half water vapor and half N2. There can be O2, but its amount is between those of the pure and the CO2 variant templates. Some Ammonia is present here as well.
+* **Ice-Water (Thick Atmosphere)** is primarily Nitrogen with a fair presence of CO2 and Methane, and zero Oxygen. Its use case is for Laythe-like worlds that are not breathable.
+* **Ice-Water (Thin Atmosphere)** is primarily CO2 (where all the light gases have been stripped by solar wind and the body's magnetosphere was insufficient to hold onto them). Trace Oxygen, just barely mine-able, is present but Nitrogen is absent. Its use case is for exotic, un-breathable, and possibly threatening ocean worlds or failed Terras on the verge of becoming air-less.
 * **Ice-Ammonia** has the most diverse resource presence of the outer/colder planet atmo classes, seconded by **Ice-Water (Thick)**. As a misnomer, the Ammonia presence is actually nearly 0, but redeems itself with a modest presence of CO2 and Methane. The **Ice-Methane, Ice-Nitrogen** atmospheres are very bare with everything but Hydrogen having frozen out of them.
 * **Oxygen** is an odd-ball configuration, highly unlikely to happen. It is 90% Oxygen with only traces of a small number of other resources. This template is not for use on gas giants.
 * **Gas (Helium)** for the unlikely gas giant composed primarily of Helium. Its primary traces are Hydrogen and Carbon Dioxide.
@@ -142,4 +148,6 @@ When assigning templates, use the filenames (with underscore removed) of the **A
 
 `RationalResourcesAU` is a placeholder mod that must be initialized by creating a folder with this name within `GameData/` or by setting an MM pass containing `:FOR[RationalResourcesAU]`. When this is activated, none of the stock planet templates will be observed by ModuleManager, saving on bloat. This option is provided for planet mods that rename or remove all of the stock planets.
 
-`RationalResourcesOverride` is a placeholder mod that must be initialized by creating a folder with this name within `GameData/` or by setting an MM pass containing `:FOR[RationalResourcesOverride]`. When this is activated, Kerbin and Sun will not receive this mod's default templates. This allows for the conditions where a planet mod changes Kerbin and Sun drastically and the default templates no longer fit them.
+`RationalResourcesOverride` is a placeholder mod that must be initialized by creating a folder with this name within `GameData/` or by setting an MM pass containing `:FOR[RationalResourcesOverride]`. When this is activated, Kerbin and Sun will not receive this mod's default templates. This allows for the conditions where a planet mod changes Kerbin and Sun drastically and the default templates no longer fit them. 
+
+You are not to create any configs that use RationalResourcesOverride. It is only useful from within this mod's own configs.
