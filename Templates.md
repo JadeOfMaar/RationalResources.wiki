@@ -12,8 +12,10 @@ From the front page. In-config template names are in code blocks and are identic
 | Ice-Nitrogen `SrfIceNitrogen` | Oxygen (Pure) `OcnOxygen` | Ice-Water (Thin, CO2-rich) `AtmIceWaterThin` | |
 | | Oxygen (+N2) `OcnOxygenN` | Ice-Ammonia `AtmIceAmmonia` | |
 | | Oxygen (+CO2) `OcnOxygenC` | Ice-Methane `AtmIceMethane` | |
-| | | Ice-Nitrogen `AtmIceNitrogen` | |
+| | Acid `OcnAcid` | Ice-Nitrogen `AtmIceNitrogen` | |
 | | | Oxygen `AtmOxygen` | |
+| | | Acid (CO2) `AtmAcidC` | |
+| | | Acid (N2) `AtmAcidN` | |
 | | | Gas (Helium) `AtmGasHelium` | |
 | | | Gas (Jovian) `AtmGasJovian` | |
 | | | Gas (Uranian) `AtmGasUranian` | |
@@ -42,9 +44,10 @@ Ocean templates shouldn't need any introduction or elaboration. As per the avail
 * **Oxygen** applies to the truly rare/exceptional body which happens to be able to achieve ownership of lakes or seas of Liquid Oxygen. The pure Oxygen template is expected to be used on worlds that have either no atmosphere, a Helium atmosphere or a pure Oxygen atmosphere.
 * **OxygenN** adds a significant fraction of Nitrogen presence to the ocean. This template is expected to be used when the body has a Nitrogen atmosphere but by owning an Oxygen ocean, part of the atmosphere sublimates.
 * **OxygenC** adds a significant fraction of Carbon Dioxide and traces of other resources to the ocean. This template is expected to be used when the body has a Carbon Dioxide atmosphere but by owning an Oxygen ocean, part of the atmosphere sublimates.
+* **Acid** applies to worlds with oceans of corrosive material. These are actually highly diluted and will contain Water, Minerals, Rock and a few other resources.
 
 ## Atmosphere
-The solid world atmosphere templates are listed from innermost to outermost, however, exceptions can easily exist. It should be noted that the ice series atmospheres are misnomers (except for Nitrogen): the resource that they are named for has frozen out of them and is no longer present. That resource should be accessible in the ground if the assigned surface template matches it.
+The solid world atmosphere templates attempt to be listed from innermost to outermost, however, exceptions can easily exist. It should be noted that the ice series atmospheres are misnomers (except for Nitrogen): the resource that they are named for has frozen out of them and is no longer present. That resource should be accessible in the ground if the assigned surface template matches it.
 * **Default** is primarily CO2 with a side of Nitrogen, Hydrogen and potentially Water. It is an interpretation of the most likely atmosphere combination to be found at exoplanets.
 * **Terra** is the breathable/homeworld class.
 * **Vulcan** applies to highly volcanic worlds. There is a small Oxygen and Water presence but it is primarily Nitrogen and CO2. There is no actual Sulfur presence as no popular mod uses the resources for it or its compounds.
@@ -55,6 +58,8 @@ The solid world atmosphere templates are listed from innermost to outermost, how
 * **Ice-Water (Thin Atmosphere)** is primarily CO2 (where all the light gases have been stripped by solar wind and the body's magnetosphere was insufficient to hold onto them). Trace Oxygen, just barely mine-able, is present but Nitrogen is absent. Its use case is for exotic, un-breathable, and possibly threatening ocean worlds or failed Terras on the verge of becoming air-less.
 * **Ice-Ammonia** has the most diverse resource presence of the outer/colder planet atmo classes, seconded by **Ice-Water (Thick)**. As a misnomer, the Ammonia presence is actually nearly 0, but redeems itself with a modest presence of CO2 and Methane. The **Ice-Methane, Ice-Nitrogen** atmospheres are very bare with everything but Hydrogen having frozen out of them.
 * **Oxygen** is an odd-ball configuration, highly unlikely to happen. It is 90% Oxygen with only traces of a small number of other resources. This template is not for use on gas giants.
+* **AcidC** for corrosive material atmospheres but where the primary constituent resource is Carbon Dioxide.
+* **AcidN** for corrosive material atmospheres but where the primary constituent resource is Nitrogen.
 * **Gas (Helium)** for the unlikely gas giant composed primarily of Helium. Its primary traces are Hydrogen and Carbon Dioxide.
 * **Gas (Jovian)** for warm-colored gas giants has fair Ammonia presence. Trace amounts of other resources do apply. This template includes its own exosphere configuration so no `Exo*` templates should be applied to a gas giant.
 * **Gas (Uranian)** for cool-colored gas giants has an equally fair Methane presence. Trace amounts of other resources do apply. This template includes its own exosphere configuration so no `Exo*` templates should be applied to a gas giant.
