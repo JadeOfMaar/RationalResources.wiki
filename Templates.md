@@ -13,7 +13,7 @@ From the front page. In-config template names are in code blocks and are identic
 | Alumina `SrfAlumina` | Oxygen (+N2) `OcnOxygenN` | Ice-Ammonia `AtmIceAmmonia` | |
 | Metal-Carbon `SrfMetalCarbon` | Oxygen (+CO2) `OcnOxygenC` | Ice-Methane `AtmIceMethane` | |
 | Metal-Sulfur `SrfMetalSulfur` | Acid `OcnAcid` | Ice-Nitrogen `AtmIceNitrogen` | |
-| Mineral `SrfRockMineral` | Heavy Hydrocarbon `OcnKerosene` | Oxygen `AtmOxygen` | |
+| Rock-Mineral `SrfRockMineral` | Heavy Hydrocarbon `OcnKerosene` | Oxygen `AtmOxygen` | |
 | | | Acid (CO2) `AtmAcidC` | |
 | | | Acid (N2) `AtmAcidN` | |
 | | | Gas (Helium) `AtmGasHelium` | |
