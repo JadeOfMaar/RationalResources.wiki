@@ -22,23 +22,39 @@ As of release 0.9.2, this mod provides [nuclear engines](Propulsion) to provide 
 # Compatibility
 Known planet packs that possess their own configurations for this mod:
 * JNSQ
+* Galaxies Unbound (partially)
+* Kerbal Sized Real Solar System
 
 Planet packs configured from/within this mod:
 * Beyond Home
 * OPM
+* Extrasolar
+* Galileo's Planet Pack
+* Grannus Expansion Pack
+* Galaxies Unbound (partially)
+* Minor Planets Expansion
+* Real Solar System
 
 # Mods
 Rational Resources is split into two mods as of v1.0.0 and features a few pseudo-mods or sub-mods, purpose-built for special use cases.
 
 **Extras/** is not a mod in itself but a collection of optional extra configs for further enriching an ISRU game. It is positioned to exist outside of GameData as its effects are feature creep and not immediately important to the RR experience.
-* **RR_Blacksmith.cfg**: This takes advantage of the two unused decks in the stock science lab, installing a "furnace" and providing a system for filling non-transferrable resources into the parts that hold them. It has its own [wiki page](Blacksmith) and initially only supports the following two resources. More may be added but won't be listed here:
+* **RR_ScienceLabBlacksmith.cfg**: This takes advantage of the two unused decks in the stock science lab, installing a "furnace" and providing a system for filling non-transferrable resources into the parts that hold them. It has its own [wiki page](Blacksmith) and initially only supports the following two resources. More may be added but won't be listed here:
   * Ablator (For trans-atmospheric vessels that try to reuse their heatshields);
   * SolidFuel (As an option for Extraplanetary Launchpads users. SRBs are spawned empty).
-* **RR_EveLiquidFuelOcean.cfg**: This adds the stock LiquidFuel resource to Eve's ocean and its harvester option to the XM-G50 intake. It is widely suggested and supported that Eve's oceans consist of heavy hydrocarbons useful for rocketry. As no resource exists in stock or CRP which fit this profile, can be refined to produce LiquidFuel, or reasonably exist at a hotter inner rocky world, LiquidFuel itself is placed here.
 * **RR_SSPXr_ContainerTypes.cfg**: This enables all of the resource-bearing parts in Stockalike Station Parts Expansion Redux to hold Rational Resources.
+* **RR_Aluminium.cfg**: Enables fuel tanks (see: TankSwitchForSquad) to hold Aluminium, changes converters to produce Aluminium instead of Metal, changes the RR hybrid SRBs to consume Aluminium instad of Metal, and if KSPIE is installed, they also consume LqdOxygen instead of Oxidizer.
+* **RR_KCTFuelResources.cfg**: Adds a handful of cryofuels used by the Nuclear Family as propellants to be considered by Kerbal Construction Time.
+* **RR_NuclearFamily.cfg**: Clones and otherwise modifies tagged atomic rocket engines to be able to use diverse cryofuels which may be more readily available than Hydrogen at some planets; Modifies atomic jets to hold and consume EnrichedUranium as with a built-in reactor, to produce ElectricCharge and ThermalPower (the latter being an additional propellant); Modifies all tagged engines to have a Kerbalism radioactivity value. The cryofuels (or otherwise viable propellants) include Ammonia, Carbon Dioxide, Methane, Nitrogen, Water.
+* **RR_ColdGasRCSStock.cfg**: (Compatible with Classic Stock.) This modifies all Squad and Restock+ MonoPropellant RCS thrusters as done by `RR_RCSFamily.cfg` below. 
+* **RR_RCSFamily.cfg**: (Compatible with Classic Stock.) This modifies tagged RCS thrusters (wither mono-prop or bi-prop) to be able to use various propellants including:
+  * Mono: IntakeAtm, Ammonia, Argon, Xenon, Methane, Carbon Dioxide, Nitrogen. (note: the ion-fuel options do not include consumption of ElectricCharge and are treated as cold gas thrusters, having very poor Isp)
+  * Bi: Hydrogen + Oxidizer, Methane + Oxidizer.
+* **RR_TACLS*.cfg**: (3 files) Changes the TAC converters in TAC itself, Airline Kuisine, and SSPXr to make less use of abstract resources and make use of RR provided resources where appropriate. Namely, the Waste output is changed to Hydrogen, Carbon or Methane where fitting.
 * **RR_StripStockConverters.cfg**: This removes all of the stock options from the Convert-O-Trons but does not affect the Drill-O-Matics.
 * **RR_TankswitchExtras.cfg**: This defines and applies just one extra tank type to all tanks enabled to use RR tank switch options. It also serves as a template for users to create their own such configs. Note that it contains requirements for a planet pack and requires the next config to be present within GameData/. This may change soon­™.
 * **RR_TankswitchForSquad.cfg** This is the core of the sub-mod `RationalResourcesSquad`.
+* **RR_MoreTankSwitches.cfg** This expands on `RationalResourcesSquad` and applies its options to the tanks of various mods.
 
 ## Core
 **RationalResources** itself is only the resource placement system. It's compatible with both the **Community Resource Pack** and the **Classic Stock** alternative system owned by Angel-125 (maker of the Wild Blue Industries suite) and co-developed by myself. This is where the B9 tank type definitions, and the alteration to the resource selection in SCANsat's UI reside. The scanner parts, the experiment addition to the stock Narrowband Scanner, and OPM compatibility also exist here.
