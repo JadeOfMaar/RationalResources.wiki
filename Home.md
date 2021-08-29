@@ -53,7 +53,7 @@ Rational Resources is split into two mods as of v1.0.0 and features a few pseudo
 * **RR_RCSFamily.cfg**: (Compatible with Classic Stock.) This modifies tagged RCS thrusters (wither mono-prop or bi-prop) to be able to use various propellants including:
   * Mono: IntakeAtm, Ammonia, Argon, Xenon, Methane, Carbon Dioxide, Nitrogen. (note: the ion-fuel options do not include consumption of ElectricCharge and are treated as cold gas thrusters, having very poor Isp)
   * Bi: Hydrogen + Oxidizer, Methane + Oxidizer.
-* **RR_TACLS* .cfg**: (3 files) Changes the TAC converters in TAC itself, Airline Kuisine, and SSPXr to make less use of abstract resources and make use of RR provided resources where appropriate. Namely, the Waste output is changed to Hydrogen, Carbon or Methane where fitting.
+* **RR_TACLS.cfg**: (+2 related files) Changes the TAC converters in TAC itself, Airline Kuisine, and SSPXr to make less use of abstract resources and make use of RR provided resources where appropriate. Namely, the Waste output is changed to Hydrogen, Carbon or Methane where fitting.
 * **RR_StripStockConverters.cfg**: This removes all of the stock options from the Convert-O-Trons but does not affect the Drill-O-Matics.
 * **RR_TankswitchExtras.cfg**: This defines and applies just one extra tank type to all tanks enabled to use RR tank switch options. It also serves as a template for users to create their own such configs. Note that it contains requirements for a planet pack and requires the next config to be present within GameData/. This may change soon­™.
 * **RR_TankswitchForSquad.cfg**: This is the core of the sub-mod `RationalResourcesSquad`.
