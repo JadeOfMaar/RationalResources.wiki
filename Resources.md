@@ -9,7 +9,7 @@ The rocket propellants (**Hydrogen, Oxygen, Methane**) are no longer readily ava
 [Hydrolox complex full view](https://i.imgur.com/3NDy1xL.png)
 
 ## Methalox
-**LqdMethane + Oxidizer** are produced through a **Convert-O-Tron** from the input resources: **LqdHydrogen** and **LqdCO2**. These are in turn, produced from their gas forms **Hydrogen** and **CarbonDioxide** through the ❄️ **RR Refrigerator**.
+**LqdMethane + Oxidizer** are produced through a **Convert-O-Tron** from the input resources: **LqdHydrogen** and **LqdCO2**. These are in turn, produced from their gas forms **Hydrogen** and **CarbonDioxide** through the ❄️ **RR Boxed Compressor**.
 ![Methalox](https://i.imgur.com/86Dzxex.png)
 
 ## Ammonia
