@@ -30,10 +30,16 @@ Hydrates and Water have been found to be incredibly common in the solar system, 
 A significant portion of the reason why **Ore** is nerfed by this mod is the fact that with so much of this kind of material everywhere, and the intense restraints on the presence and potential of Carbon, there is more reason to disallow the basic, stock gameplay convenience of LFO production and push players towards developing and using mods that do not rely on Ore and stock **LiquidFuel**.
 
 ## Carbon
-**CarbonDioxide** is plentiful within reason. It is in Duna's crust, ice caps and atmosphere, in Eve's atmosphere, in the exosphere or trace atmosphere of air-less inner rocky worlds (see `ExoRock` template), and in trace amounts in the oceans of `IceMethane` class worlds. The **Convert-O-Tron** includes a **CO2 Splitter** which produces **Oxygen** from **CarbonDioxide**, and a **Carbon Extractor** option which accepts **Ore**.
-![CO2 Splitter](https://i.imgur.com/YjhA0ZQ.png)
+**CarbonDioxide** is plentiful within reason. It is in Duna's crust, ice caps and atmosphere, in Eve's atmosphere, in the exosphere or trace atmosphere of air-less inner rocky worlds (see `ExoRock` template), and in trace amounts in the oceans of `IceMethane` class worlds. 
 
-> Rational Resources provides a Carbon Extractor chain which allows for Ore --> Carbon 
+> The following Carbon-based ISRU chains are provided:
+> - Carbon Extractor: Ore --> Carbon.
+> - Carbon Monoxide A generator:  Carbon Dioxide --> Carbon Monoxide, Oxygen.
+> - Carbon Monoxide B generator:  Carbon, Water--> Carbon Monoxide, Hydrogen.
+> - Carbon Dioxide generator: Carbon, Oxygen --> Carbon Dioxide.
+> - Carbon Dioxide fuser: Carbon, Oxygen --> Carbon Dioxide.
+> - Carbon Dioxide splitter: Carbon Dioxide --> Carbon, Oxygen.
+
 
 ## Oxygen
 **Oxygen** is plentiful within reason. It can be found on any world with the `AtmTerra` atmosphere template (therefore, any Kerbin-alike world), in trace amounts in the exosphere of air-less rocky worlds (see `ExoRock` template), in Kerbin's moons, in the crusts of `RockIce` class planets, and in trace amounts in the oceans of `IceNitrogen` class worlds. It may exist in Duna's atmosphere as well, after being confirmed to just barely exist in Mars' atmosphere.
