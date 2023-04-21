@@ -63,11 +63,17 @@ Used by: MKS.
 > Without MKS, this is resource is very welcome for its secondary role.
 
 ## Gypsum
-[Gypsum](https://en.wikipedia.org/wiki/Gypsum) A Sulfate mineral with formula: CaSO4+2(H2O). Its only known use is as processing for Fertilizer but it is made prominent on planets and moons with Vulcan templates.
+[Gypsum](https://en.wikipedia.org/wiki/Gypsum), a Sulfate mineral with formula: CaSO4+2(H2O). Its only known use is as processing for Fertilizer but it is made prominent on planets and moons with Vulcan templates.
 Used by: MKS.
 
+## MetallicOre
+An abstract resource which serves as the Ore of the most comomon metals used in everyday metalwork. It particularly represents Iron (but could also cover Aluminium, Lead and Copper in particular) and its value rests fully in refinement for **Metals** resource, used by any of the off-world construction mods. MetallicOre and Metals have a non-CRP version, **MetalOre** and **Metal** which are exclusive to the mod Extraplanetary Launchpads (EL).
+Used by: EL and any accesory mods to EL, Global Construction.
+
+Rational Resources ensures the presence of both MetallicOre and MetalOre but cannot force the two to share the same abundace value wherever they are found.
+
 ## Monazite
-[Monazite](https://en.wikipedia.org/wiki/Monazite) A phosphate mineral which contains any of the wide array of rare-earth elements. These elements, largely metals, are valuable to industrial processes of electrical and electronic components, lasers, glass, and magnetic materials.
+[Monazite](https://en.wikipedia.org/wiki/Monazite), a phosphate mineral which contains any of the wide array of rare-earth elements. These elements, largely metals, are valuable to industrial processes of electrical and electronic components, lasers, glass, and magnetic materials.
 Used by: KSPI-E.
 
 > Rational Resources provides a Monazite Splitter chain whose outputs are: RareMetals, Phospohorus, Oxygen. Phospohorus does not exist in the CRP and is defined by this mod.
