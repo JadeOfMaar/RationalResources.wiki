@@ -22,7 +22,7 @@ Although not actively treated as a propellant, and having potential uses in life
 [Ammonia complex full-view](https://i.imgur.com/1OU3sh1.png)
 
 ## Hydrates
-**Hydrates**, in itself, is not a propellant but is an abstract and an umbrella resource named for being a structure of Water molecules enclosing atoms or small molecules of other resources. The **Convert-O-Tron** gains a **Hydrates Splitter** converter which frees these resources and produces **Water, MetalOre/MetallicOre, ArgonGas**, **XenonGas** and **Oxygen**. It is not required to have a tank for each of these resources on a vessel which farms Hydrates. All of these outputs have the setting `DumpExcess = True` which means that whether their tanks are full, locked or absent, the converter will run until any resources without this setting do fill up.
+**Hydrates**, in itself, is not a propellant but is an abstract and an umbrella resource named for being a structure of Water molecules enclosing particles of other resources. The **Convert-O-Tron** gains a **Hydrates Splitter** converter which frees these resources and produces **Water, MetalOre/MetallicOre, ArgonGas**, **XenonGas** and **Oxygen**. It is not required to have a tank for each of these resources on a vessel which farms Hydrates. All of these outputs have the setting `DumpExcess = True` which means that whether their tanks are full, locked or absent, the converter will run until any resources without this setting do fill up.
 ![Hydrates Splitter](https://i.imgur.com/zTx7OVW.png)
 
 Hydrates and Water have been found to be incredibly common in the solar system, from even being located in shadowed craters on Mercury, to the sub-surface oceans of the ice moons, to trace amounts within Jupiter, in mountains on Pluto, and the comets themselves which descend from the vast Kuiper Belt and just maybe even the Oort Cloud. 
@@ -30,7 +30,7 @@ Hydrates and Water have been found to be incredibly common in the solar system, 
 A significant portion of the reason why **Ore** is nerfed by this mod is the fact that with so much of this kind of material everywhere, and the intense restraints on the presence and potential of Carbon, there is more reason to disallow the basic, stock gameplay convenience of LFO production and push players towards developing and using mods that do not rely on Ore and stock **LiquidFuel**.
 
 ## Carbon
-**CarbonDioxide** is plentiful within reason. It is in Duna's crust, ice caps and atmosphere, in Eve's atmosphere, in the exosphere or trace atmosphere of air-less inner rocky worlds (see `ExoRock` template), and in trace amounts in the oceans of `IceMethane` class worlds. 
+**CarbonDioxide** is plentiful within reason. It is in Duna's crust, ice caps and atmosphere, in Eve's atmosphere, in the exosphere or trace atmosphere of air-less inner rocky worlds (see `ExoRock` template), and in trace amounts in the oceans of `IceMethane` class worlds.
 
 > The following Carbon-based ISRU chains are provided:
 > - Carbon Extractor: Ore --> Carbon.
@@ -79,7 +79,7 @@ Used by: MKS.
 > Without MKS, this is resource is very welcome for its secondary role.
 
 ## Rock
-Rational Resources defines this resource and replaces USI's Dirt with it.
+Rational Resources defines this resource and replaces USI's Dirt with it. Rock and Dirt are both reated as a low-grade version of Ore. It is mostly Oxygen and is mostly guaranteed to contain traces of nearly everything useful to a given person's ISRU game. But it's very weird to read, in any context, that every planet in KSP has its crust consist of 15 ~ 35% Dirt.
 
 ## Silicates
 Any compound of Silion but primarily any oxide of Silicon. It goes without saying that sandy planets in particular, and any planet that isn't a frosty water world is bound to have a generous portion of Silicates. Silicates can be split for pure Silicon for making electronics, and Oxygen for life support and rocket propellant.
@@ -96,3 +96,6 @@ Used by: KSPI-E.
 ## Substrate
 This is a very abstract resource and has no relation to any particular substances or crafted items so a Wikipedia link is not helpful. A substrate is anything that can be used as a medium on which, or in which, something else is built or grown. Rational Resources has no use for this but it leads into the production of USI's Polymers and Organics.
 Used by: MKS.
+
+## Uraninite
+[Uraninite](https://en.wikipedia.org/wiki/Uraninite) is a mineral and is the Ore of Uranium. Uraninite by itself is radioactive and needs to be handled with great care, though not as much care as refined, pure Uranium. Uraninite harvesting and processing are provided by Rational Resources Blacksmith, KSPI-E and MKS. Other mods may provide for processing but not for harvesting.
