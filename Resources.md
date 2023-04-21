@@ -1,5 +1,5 @@
 The primary propellant combinations offered and encouraged by Rational Resources are **Hydrolox, Methalox, ArgonGas, XenonGas**.
-The rocket propellants (**Hydrogen, Oxygen, Methane**) may or may not be readily available in their liquid form. When they are not, they must be converted from their gas forms. To achieve this requires the ❄️ **RR Boxed Compressor** part or equivalent converter modules. THese include compatible WBI Omniconverter devices and the KSPI-E Interstellar Refridgerator.
+The rocket propellants (**Hydrogen, Oxygen, Methane**) may or may not be readily available in their liquid form. When they are not, they must be converted from their gas forms. To achieve this requires the ❄️ **RR Boxed Compressor** part or equivalent converter modules. These include compatible WBI Omniconverter devices and the KSPI-E Interstellar Refridgerator.
 ![Fridge chains](https://i.imgur.com/447UHcp.png)
 
 
@@ -33,8 +33,60 @@ A significant portion of the reason why **Ore** is nerfed by this mod is the fac
 **CarbonDioxide** is plentiful within reason. It is in Duna's crust, ice caps and atmosphere, in Eve's atmosphere, in the exosphere or trace atmosphere of air-less inner rocky worlds (see `ExoRock` template), and in trace amounts in the oceans of `IceMethane` class worlds. The **Convert-O-Tron** includes a **CO2 Splitter** which produces **Oxygen** from **CarbonDioxide**, and a **Carbon Extractor** option which accepts **Ore**.
 ![CO2 Splitter](https://i.imgur.com/YjhA0ZQ.png)
 
+> Rational Resources provides a Carbon Extractor chain which allows for Ore --> Carbon 
+
 ## Oxygen
 **Oxygen** is plentiful within reason. It can be found on any world with the `AtmTerra` atmosphere template (therefore, any Kerbin-alike world), in trace amounts in the exosphere of air-less rocky worlds (see `ExoRock` template), in Kerbin's moons, in the crusts of `RockIce` class planets, and in trace amounts in the oceans of `IceNitrogen` class worlds. It may exist in Duna's atmosphere as well, after being confirmed to just barely exist in Mars' atmosphere.
 
 ## Nitrogen
 **Nitrogen** is an immensely available and fairly valuable gaseous resource. It is plentiful in the crusts of the coldest of ice worlds, in the crust of Minmus, in every atmosphere except of gas giants, and may be the most likely substance to be found in the oceans of ice worlds if not water. Nitrogen is required by some life support mods and for producing **Ammonia** and **MonoPropellant**.
+
+# Other
+Resources in this section are not particularly important to what this mod encourages, nonetheless, they are important...mostly, and it's helpful to know them in the event that someone invents a use case and finds themselves looking for these resources or trying to invent a substitute. The mods that these resources are primarily useful to will be noted.
+
+## Alumina
+Umbrella term for (the forms of) Aluminium Oxide. Like on the IRL moon, this resource is ensured to occur in large quantity on The Mun in KSP. It is desirable for the use case of splitting it for Aluminium and LqdOxygen which can be recombined via ignition in hybrid solid rockets. With Aluminium being an alkali metal, the potential exists for higher Isp vs standard solid fuel formulae.
+Used by: KSPI-E.
+
+> Rational Resources provides an Alumina Splitter chain whose outputs are: Aluminium, Oxygen.
+
+## ExoticMinerals
+An abstract of popular but very high-priced minerals (non-metals) (vs the regular/common **Minerals** abstract resource). As the name suggests, these are harder to find but can occur on any world and secondarily, are very rewarding to mine and ship home in bulk to sell for Funds. Primarily, their purpose is for consumption in production chains for rare and costly components for machinery.
+Used by: MKS.
+
+> Without MKS, this is resource is very welcome for its secondary role.
+
+## Gypsum
+[Gypsum](https://en.wikipedia.org/wiki/Gypsum) A Sulfate mineral with formula: CaSO4+2(H2O). Its only known use is as processing for Fertilizer but it is made prominent on planets and moons with Vulcan templates.
+Used by: MKS.
+
+## Monazite
+[Monazite](https://en.wikipedia.org/wiki/Monazite) A phosphate mineral which contains any of the wide array of rare-earth elements. These elements, largely metals, are valuable to industrial processes of electrical and electronic components, lasers, glass, and magnetic materials.
+Used by: KSPI-E.
+
+> Rational Resources provides a Monazite Splitter chain whose outputs are: RareMetals, Phospohorus, Oxygen. Phospohorus does not exist in the CRP and is defined by this mod.
+
+## RareMetals
+An abstract of popular but very high-priced metals (vs the regular/common **MetallicOre** abstract resource). As the name suggests, these are harder to find but can occur on worlds that have metal cores and secondarily, are very rewarding to mine and ship home in bulk to sell for Funds. Primarily, their purpose is for consumption in production chains for rare and costly components for machinery.
+Used by: MKS.
+
+> Without MKS, this is resource is very welcome for its secondary role.
+
+## Rock
+Rational Resources defines this resource and replaces USI's Dirt with it.
+
+## Silicates
+Any compound of Silion but primarily any oxide of Silicon. It goes without saying that sandy planets in particular, and any planet that isn't a frosty water world is bound to have a generous portion of Silicates. Silicates can be split for pure Silicon for making electronics, and Oxygen for life support and rocket propellant.
+Used by: MKS.
+
+> Rational Resources provides a Silicates Splitter chain whose outputs are: Silicon, Oxygen.
+
+## Spodumene
+[Spodumene](https://en.wikipedia.org/wiki/Spodumene) is a mineral with forumla LiAl(SiO3)2. Its use in KSPI-E is unknown to me but it entirely consists of elements that are defined and used in KSP mods, not just KSPI-E.
+Used by: KSPI-E.
+
+> Rational Resources provides a SpodumeneSplitter chain whose outputs are: Lithium, Metals, Silicates, Aluminium. Lithium is used by Near Future Propulsion ion engines, Metals is used by off-world construction, Aluminium is used by KSPI-E and Silicon is used by MKS.
+
+## Substrate
+This is a very abstract resource and has no relation to any particular substances or crafted items so a Wikipedia link is not helpful. A substrate is anything that can be used as a medium on which, or in which, something else is built or grown. Rational Resources has no use for this but it leads into the production of USI's Polymers and Organics.
+Used by: MKS.
