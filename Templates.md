@@ -2,10 +2,10 @@ From the front page. In-config template names are in code blocks and are identic
 
 | Surface | Ocean | Atmosphere | Exo (Trace) |
 | --- | --- | --- | --- |
-| Rock `SrfRock` | Terra `OcnTerra` | Default (CO2-rich) `AtmDefault` | Rock `ExoRock` |
-| Silica `SrfSilica` | Nitrogen `OcnNitrogen` | Terra `AtmTerra` | Ice `ExoIce` |
-| Volcanic `SrfVulcan` | Methane `OcnMethane` | Volcanic `AtmVulcan` | None `ExoNone` |
-| Rock-Metal `SrfRockMetal` | Ammonia `OcnAmmonia` | Steam (Pure) `AtmSteam` |
+| Rock `SrfRock` | Terra `OcnTerra` | Default (CO2-rich) `AtmDefault` | Fire `ExoFire` |
+| Silica `SrfSilica` | Nitrogen `OcnNitrogen` | Terra `AtmTerra` | Rock `ExoRock` |
+| Volcanic `SrfVulcan` | Methane `OcnMethane` | Volcanic `AtmVulcan` | Ice `ExoIce` |
+| Rock-Metal `SrfRockMetal` | Ammonia `OcnAmmonia` | Steam (Pure) `AtmSteam` | None `ExoNone` |
 | Rock-Ice `SrfRockIce` | Lava `OcnLava` | Steam (+CO2) `AtmSteamC` | |
 | Ice-Water `SrfIceWater` | Warm Mud `OcnMudWarm` | Steam (+N2) `AtmSteamN` | |
 | Ice-Methane `SrfIceMethane` | Frozen Mud `OcnMudCold` | Ice-Water (Thick, N2-rich) `AtmIceWaterThick` | |
@@ -90,8 +90,9 @@ Given the concept of Metallicity, some restrictions should be obeyed when config
 
 ## Exosphere
 These provide only exosphere bands-- resources that can be harvested while orbiting or landed at an airless world. They also add a crustal LqdHe3 presence. These are meant to only be applied to airless worlds as a number of the atmosphere templates will include their own exosphere placements.
-* **Exo-Rock** is for airless rocky worlds, namely Moho. It always adds Carbon Dioxide, Helium and Rock to near space with a chance of Oxygen and Water.
-* **Exo-Ice** is for airless ice worlds. It always adds Water, with a chance of Carbon Dioxide, Helium and Nitrogen.
+* **Exo-Fire** is for airless lava worlds. It always adds Carbon Dioxide, Helium-3, Methane and Rock to near space with a high chance of crustal Helium-3.
+* **Exo-Rock** is for airless rocky worlds, namely Moho. It always adds Carbon Dioxide, Helium-3, Rock and Water to near space with a high chance of crustal Helium-3.
+* **Exo-Ice** is for airless ice worlds. It always adds Water, with a chance of Carbon Dioxide, Helium-3 and Nitrogen.
 * **Exo-None** is for airless worlds that specifically cannot hold an exosphere. It's not required to apply this to every airless world that has no exosphere, but it is useful for worlds where it would be a good idea to make this absence clear, and is useful for the science results.
 
 These atmosphere templates include exosphere templates: **AtmDefault, AtmIceWaterThick, AtmTerra, StarPop(x), Atm_Gas(x), Atm_Oxygen, Atm_Sulfur** but these do not: **Atm_IceWaterThin, Atm_IceAmmonia, Atm_IceMethane, Atm_IceNitrogen**. The planetary atmosphere templates typically contain just some combination of, but never most of these at once (Carbon Dioxide, Helium3, Nitrogen, Oxygen, Rock, Water), but the star templates introduce exo bands filled with nearly all of the resources that can be found in the atmospheres of solid worlds and gas giants, and exotics such as Antimatter, with respect to Metallicity, and consequently making it much more worthwhile to bring orbital resource scanners and harvesters into low orbit of any star.
