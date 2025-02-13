@@ -1,0 +1,8 @@
+There is a set of somewhat hidden mod triggers that the player can use to activate settings that aren't broadly advertised. Create a folder directly in GameData with the name given (create `GameData/<TriggerName>/` or create an MM patch which contains `:FOR[<TriggerName>]`.
+The triggers are listed here:
+
+- `RationalResourcesEasy`. This restores high Ore abundances to every world and cures the conflicting needs within players who really want to use Rational Resources but who also want Ore to remain highly abundant. (You weaklings. :P )
+- `RationalResourcesOverride`. This tells Rational Resources not to apply its presets to Sun and Kerbin. This exists for use by planet packs that change these bodies to be very far from the usual yellow star with green planet. This is useful to planet mods such as After Kerbin where Kerbin is a terraformed, oversized Duna and Sun is a red giant.
+- `RationalResourcesTemplateCustom`. This tells Rational Resources to not load its built-in templates. This allows the player to define their own contents for each template.
+- `RationalResourcesNoCRP`. This tells Rational Resources to ignore just the CRP templates and the CRP functions in RationalResourcesCompanion. Classic Stock functions in RationalResourcesCompanion are now inactive unless this is called.
+- `RationalResourcesAU`. This tells Rational Resources to ignore the stock planets when applying its templates. This is useful for planet mods which keep the stock planet names but change major details about them. Planet mods such as JNSQ or Techo's Stock Planet Revamp.
