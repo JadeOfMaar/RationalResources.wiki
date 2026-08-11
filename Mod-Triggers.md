@@ -1,4 +1,4 @@
-There is a set of somewhat hidden mod triggers that the player can use to activate settings that aren't broadly advertised. Create a folder directly in GameData with the name given (create `GameData/<TriggerName>/` or create an MM patch which contains `:FOR[<TriggerName>]`.)
+There is a set of somewhat hidden mod triggers that the player can use to activate settings that aren't broadly advertised. Create a folder directly in GameData with the name given (create `GameData/<TriggerName>/` or create a ModuleManager patch which contains `:FOR[<TriggerName>]`.)
 The config needs to be a `.cfg` file which contains a dummy patch operation like this:
 ```c
 DUMMYNODE {}
