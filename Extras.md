@@ -49,7 +49,7 @@ This mod seeks to introduce 3 or more resources for machine parts (with similar 
 This mod provides RR options (mostly gaseous resources but also Metals and Rock) to SSPXr's tanks. These tanks are explicitly meant to not hold propellants so nothing else is added to them.
 
 # Squad
-RR Squad provides the bulk of RR propellant options to the stock tanks, the fuel tanks of many mods and ideally any tanks that use the stock manufacturer names. This works with and without CryoTanks being installed.
+RR Squad provides the bulk of RR propellant options to the stock tanks, the fuel tanks of many mods and ideally any tanks that use the stock manufacturer names. This works with and without CryoTanks being installed. Fuel switching also applies to engines with built-in tanks and which use the stock manufacturers. The examples of this are the Twin-boar LFB and the Restock+ Pug.
 
 # TAC LS
 RR TACLS causes some of the resource converters of TAC LS to produce proper, useful resources that are handwaved by that mod as the Waste resource. The changes:
