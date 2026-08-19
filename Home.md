@@ -21,19 +21,28 @@ As of release 0.9.2, this mod provides [nuclear engines](Propulsion) to provide 
 
 # Compatibility
 Known planet packs that possess their own configurations for this mod:
-* JNSQ
+* Celestial Harmony
 * Galaxies Unbound (partially)
+* JNSQ
 * Kerbal Sized Real Solar System
+* Promised Worlds
 
 Planet packs configured from/within this mod:
 * Beyond Home
-* OPM
 * Extrasolar
+* Far Frontiers
 * Galileo's Planet Pack
 * Grannus Expansion Pack
 * Galaxies Unbound (partially)
+* Kcalbeloh
+* Kerbal Star Systems 2
 * Minor Planets Expansion
+* OPM
+* Other Worlds Reboot
+* QuackPack
+* Real Exoplanets
 * Real Solar System
+* Sol
 
 # Mods
 Rational Resources is split into two mods as of v1.0.0 and features a few pseudo-mods or sub-mods, purpose-built for special use cases.
