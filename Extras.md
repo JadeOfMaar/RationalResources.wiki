@@ -57,6 +57,6 @@ RR TACLS causes some of the resource converters of TAC LS to produce proper, use
 | Resource converter | OG output | New output |
 | -- | -- | -- |
 | Sabatier Reactors | Oxygen + Waste | Water + Methane |
-|Water Splitters  | Oxygen + Waste | Oxygen + Hydrogen |
+| Water Splitters | Oxygen + Waste | Oxygen + Hydrogen |
 | Carbon Extractor | Oxygen + Waste | Oxygen + Carbon |
 | Air Filter | Oxygen (as converter) | Oxygen, Nitrogen, Water (as harvester) |
