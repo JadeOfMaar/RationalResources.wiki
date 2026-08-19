@@ -1,107 +1,162 @@
-The primary propellant combinations offered and encouraged by Rational Resources are **Hydrolox, Methalox, ArgonGas, XenonGas**.
-The rocket propellants (**Hydrogen, Oxygen, Methane**) may or may not be readily available in their liquid form. When they are not, they must be converted from their gas forms. To achieve this requires the ❄️ **RR Boxed Compressor** part or equivalent converter modules. These include compatible WBI Omniconverter devices and the KSPI-E Interstellar Refridgerator.
-![Fridge chains](https://i.imgur.com/447UHcp.png)
+# Mined
+## Ore
+The omnipotent abstract resource that comes stock with KSP. RR originally greatly reduces its abundance in order to push the player away from relying on it so much. Later on, Ore has been defined (with some real life mineral equivalents attached) as something primarily poor of the constituents of common propellants and secondarily poor of most niche substances such as diverse metals for anything more functional than the superstructure of a vessel.
 
-
-## Hydrolox
-**LqdHydrogen + Oxidizer** are produced either through the ❄️ **RR Boxed Compressor** part, from their respective gas inputs (**Hydrogen, Oxygen**) or through a **Convert-O-Tron** from the input resource **Water**, which can (when not readily available) be acquired from the **Hydrates** resource via the Hydrates Splitter module. The Convert-O-Tron does not produce these in gas form from water in order to spare players the truly needless step of refrigerating these resources (again), and precludes the need for converter modules to allow these resources to boil and become their gas forms in order to be used.
-![Hydrolox A + B](https://i.imgur.com/3NDy1xL.png)
-[Hydrolox complex full view](https://i.imgur.com/3NDy1xL.png)
-
-## Methalox
-**LqdMethane + Oxidizer** are produced through a **Convert-O-Tron** from the input resources: **LqdHydrogen** and **LqdCO2**. These are in turn, produced from their gas forms **Hydrogen** and **CarbonDioxide** through the ❄️ **RR Boxed Compressor**.
-![Methalox](https://i.imgur.com/86Dzxex.png)
-
-## Ammonia
-Although not actively treated as a propellant, and having potential uses in life support systems, **Ammonia** is worth mentioning in detail. It is present in 2 ISRU chains, virtually 3.
-* It is produced from **LqdNitrogen** and **LqdHydrogen** through a **Convert-O-Tron** 🔸 (see Orange paths).
-* It can be separated to recover **LqdNitrogen** and **LqdHydrogen** through a **Convert-O-Tron** 🔸 (see Orange paths).
-* It can be converted to create **MonoPropellant** with a side of **LqdHydrogen** 🔺 (see Red paths).
-* Its components **LqdNitrogen** and **LqdHydrogen** can be sent through a **Convert-O-Tron** to produce **MonoPropellant** 💛 (see Yellow paths).
-![Ammonia](https://i.imgur.com/1OU3sh1.png)
-[Ammonia complex full-view](https://i.imgur.com/1OU3sh1.png)
-
-## Hydrates
-**Hydrates**, in itself, is not a propellant but is an abstract and an umbrella resource named for being a structure of Water molecules enclosing particles of other resources. The **Convert-O-Tron** gains a **Hydrates Splitter** converter which frees these resources and produces **Water, MetalOre/MetallicOre, ArgonGas**, **XenonGas** and **Oxygen**. It is not required to have a tank for each of these resources on a vessel which farms Hydrates. All of these outputs have the setting `DumpExcess = True` which means that whether their tanks are full, locked or absent, the converter will run until any resources without this setting do fill up.
-![Hydrates Splitter](https://i.imgur.com/zTx7OVW.png)
-
-Hydrates and Water have been found to be incredibly common in the solar system, from even being located in shadowed craters on Mercury, to the sub-surface oceans of the ice moons, to trace amounts within Jupiter, in mountains on Pluto, and the comets themselves which descend from the vast Kuiper Belt and just maybe even the Oort Cloud. 
-
-A significant portion of the reason why **Ore** is nerfed by this mod is the fact that with so much of this kind of material everywhere, and the intense restraints on the presence and potential of Carbon, there is more reason to disallow the basic, stock gameplay convenience of LFO production and push players towards developing and using mods that do not rely on Ore and stock **LiquidFuel**.
-
-## Carbon
-**CarbonDioxide** is plentiful within reason. It is in Duna's crust, ice caps and atmosphere, in Eve's atmosphere, in the exosphere or trace atmosphere of air-less inner rocky worlds (see `ExoRock` template), and in trace amounts in the oceans of `IceMethane` class worlds.
-
-> The following Carbon-based ISRU chains are provided:
-> - Carbon Extractor: Ore --> Carbon.
-> - Carbon Monoxide A generator:  Carbon Dioxide --> Carbon Monoxide, Oxygen.
-> - Carbon Monoxide B generator:  Carbon, Water--> Carbon Monoxide, Hydrogen.
-> - Carbon Dioxide generator: Carbon, Oxygen --> Carbon Dioxide.
-> - Carbon Dioxide fuser: Carbon, Oxygen --> Carbon Dioxide.
-> - Carbon Dioxide splitter: Carbon Dioxide --> Carbon, Oxygen.
-
-
-## Oxygen
-**Oxygen** is plentiful within reason. It can be found on any world with the `AtmTerra` atmosphere template (therefore, any Kerbin-alike world), in trace amounts in the exosphere of air-less rocky worlds (see `ExoRock` template), in Kerbin's moons, in the crusts of `RockIce` class planets, and in trace amounts in the oceans of `IceNitrogen` class worlds. It may exist in Duna's atmosphere as well, after being confirmed to just barely exist in Mars' atmosphere.
-
-## Nitrogen
-**Nitrogen** is an immensely available and fairly valuable gaseous resource. It is plentiful in the crusts of the coldest of ice worlds, in the crust of Minmus, in every atmosphere except of gas giants, and may be the most likely substance to be found in the oceans of ice worlds if not water. Nitrogen is required by some life support mods and for producing **Ammonia** and **MonoPropellant**.
-
-# Other
-Resources in this section are not particularly important to what this mod encourages, nonetheless, they are important...mostly, and it's helpful to know them in the event that someone invents a use case and finds themselves looking for these resources or trying to invent a substitute. The mods that these resources are primarily useful to will be noted.
+**Equivalent substance**: 
+- [Biotite](https://en.wikipedia.org/wiki/Biotite) : Fe<sub>3</sub>AlSi<sub>3</sub>O<sub>10</sub>F<sub>2</sub>
+- [Calcite](https://en.wikipedia.org/wiki/Calcite) : CaCO<sub>3</sub>
 
 ## Alumina
-Umbrella term for (the forms of) Aluminium Oxide. Like on the IRL moon, this resource is ensured to occur in large quantity on The Mun in KSP. It is desirable for the use case of splitting it for Aluminium and LqdOxygen which can be recombined via ignition in hybrid solid rockets. With Aluminium being an alkali metal, the potential exists for higher Isp vs standard solid fuel formulae.
-Used by: KSPI-E.
+Primarily used by KSPI-E for the production of Aluminium for hybrid solid rocket motors. Secondarily used by Sterling Systems as a fuel option in its metal fuel cells.
 
-> Rational Resources provides an Alumina Splitter chain whose outputs are: Aluminium, Oxygen.
+**Equivalent substance**: 
+- [Aluminium Oxide](https://en.wikipedia.org/wiki/Aluminium_oxide) : Al<sub>2</sub>O<sub>3</sub>
 
 ## ExoticMinerals
-An abstract of popular but very high-priced minerals (non-metals) (vs the regular/common **Minerals** abstract resource). As the name suggests, these are harder to find but can occur on any world and secondarily, are very rewarding to mine and ship home in bulk to sell for Funds. Primarily, their purpose is for consumption in production chains for rare and costly components for machinery.
-Used by: MKS.
+A high value abstract resource used by MKS. It is processed into the very useful Chemicals resource (which will be used by RR within its compatibility with the Chemical Technologies mods) and into Refined Exotics (which may not be used by RR). No mineral has been chosen yet which: Satisfies RR's anticipated uses of real substances; Contains common elements that aren't metal so, currently, it is seen as redundant with RareMetals.
 
-> Without MKS, this is resource is very welcome for its secondary role.
+**Equivalent substance**: 
+- [Pezzottaite](https://en.wikipedia.org/wiki/Pezzottaite) : Cs(Be<sub>2</sub>Li)Al<sub>2</sub>Si<sub>6</sub>O<sub>18</sub>
+- [Loparite](https://en.wikipedia.org/wiki/Loparite-(Ce)) custom : RNbO3 *where R is any of the lighter [Lanthanides](https://en.wikipedia.org/wiki/Lanthanide)*
+
 
 ## Gypsum
-[Gypsum](https://en.wikipedia.org/wiki/Gypsum), a Sulfate mineral with formula: CaSO4+2(H2O). Its only known use is as processing for Fertilizer but it is made prominent on planets and moons with Vulcan templates.
-Used by: MKS.
+An ore of Sulfur. Its use by MKS is as the one input into Fertilizer production but RR sees things differently and currently has no use for it.
+
+**Equivalent substance**: 
+- [Gypsum](https://en.wikipedia.org/wiki/Gypsum) : CaSO<sub>4</sub>+(H<sub>2</sub>O)<sub>2</sub>
+
+## Hydrates
+An abstract resource. It is favored as an ever-present source of Water with various other useful substances bound within. RR highly endorses it as it leads to production of Hydrolox for chemical rockets, Boron for fusion reactors and Borane rockets, and ArgonGas for ion engines.
+
+**Equivalent substance**: 
+- [Ferrihydrite](https://en.wikipedia.org/wiki/Ferrihydrite) : (Fe<sub>2</sub>O<sub>3</sub>)<sub>2</sub>+H<sub>2</sub>O
+- [Borax](https://en.wikipedia.org/wiki/Borax) : Na<sub>2</sub>B<sub>4</sub>O<sub>5</sub>(OH)<sub>4</sub>+(H<sub>2</sub>O)<sub>8</sub>
+- Random noble gases : Ar<sub>3</sub>+Xe
+
+## Kerogen
+Not implemented but highly considered. Certain resources such as LiquidFuel (representing Kerosene) cannot simply be produced at any planet so there is some interest in applying this restriction, this requirement, which happens to add value to any planet that counts as Earth-like / Kerbin-like.
+
+**Equivalent substance**: 
+- [Kerogen](https://en.wikipedia.org/wiki/Kerogen)
 
 ## MetallicOre
-An abstract resource which serves as the Ore of the most comomon metals used in everyday metalwork. It particularly represents Iron (but could also cover Aluminium, Lead and Copper in particular) and its value rests fully in refinement for **Metals** resource, used by any of the off-world construction mods. MetallicOre and Metals have a non-CRP version, **MetalOre** and **Metal** which are exclusive to the mod Extraplanetary Launchpads (EL).
-Used by: EL and any accesory mods to EL, Global Construction.
+An abstract ore which may ideally be refined into several metal resources, but due to preceding Extraplanetary Launchpads integration and RR's interpretation of other mined resources as ores of niche metals, this resource is treated as simply Iron ore, as is the case with EL's MetalOre resource.
 
-Rational Resources ensures the presence of both MetallicOre and MetalOre but cannot force the two to share the same abundace value wherever they are found.
+**Equivalent substance**: 
+- [Hematite](https://en.wikipedia.org/wiki/Hematite) : Fe<sub>2</sub>O<sub>3</sub>
+
+## Minerals
+An abstract resource representing the great majority of ores, if not simply all of them. Per the existing use of other, not-completely abstract ore resources, Minerals is interpreted as a complex of mainly alkali-esque metals and the halogens and other non-metals, with occasional presence of other goods.
+
+**Equivalent substance**: 
+- [Arfvedsonite](https://en.wikipedia.org/wiki/Arfvedsonite): Na<sub>3</sub>Mg<sub>4</sub>FeSi<sub>8</sub>O<sub>22</sub>(OH)<sub>2</sub>
+- [Fluorite](https://en.wikipedia.org/wiki/Fluorite) : CaF<sub>2</sub>
 
 ## Monazite
-[Monazite](https://en.wikipedia.org/wiki/Monazite), a phosphate mineral which contains any of the wide array of rare-earth elements. These elements, largely metals, are valuable to industrial processes of electrical and electronic components, lasers, glass, and magnetic materials.
-Used by: KSPI-E.
+A resource used by KSPIE. It is an ore of Thorium and the lighter Lanthanides. It was implemented by RR in anticipation of non-KSPIE fission reactor mods with Thorium breeder cycles and also to produce Phosphorus which was only briefly endorsed as a resource to recover for funds.
 
-> Rational Resources provides a Monazite Splitter chain whose outputs are: RareMetals, Phospohorus, Oxygen. Phospohorus does not exist in the CRP and is defined by this mod.
+**Equivalent substance**: 
+- [Monazite](https://en.wikipedia.org/wiki/Monazite) : ThPO<sub>4</sub>
 
 ## RareMetals
-An abstract of popular but very high-priced metals (vs the regular/common **MetallicOre** abstract resource). As the name suggests, these are harder to find but can occur on worlds that have metal cores and secondarily, are very rewarding to mine and ship home in bulk to sell for Funds. Primarily, their purpose is for consumption in production chains for rare and costly components for machinery.
-Used by: MKS.
+An abstract resource native to MKS. RR currently has no use for it other than as a source for Beryllium for the highest fuel option in Sterling Systems metal fuel cells.
 
-> Without MKS, this is resource is very welcome for its secondary role.
+**Equivalent substance**: 
+- [Gadolinite](https://en.wikipedia.org/wiki/Gadolinite) : R<sub>2</sub>Be<sub>3</sub>Si<sub>2</sub>O<sub>10</sub> *where R is Scandium, Yttrium or any Lanthanide*
 
 ## Rock
-Rational Resources defines this resource and replaces USI's Dirt with it. Rock and Dirt are both reated as a low-grade version of Ore. It is mostly Oxygen and is mostly guaranteed to contain traces of nearly everything useful to a given person's ISRU game. But it's very weird to read, in any context, that every planet in KSP has its crust consist of 15 ~ 35% Dirt.
+This resource was originally presented as a proper low-grade ore, displacing Ore itself and Dirt (the MKS equivalent) as the primary constituent of planetary surfaces. No recipes use it as yet, though it was intended to additionally be available in planetary rings and trace atmosphere (as space dust before Space Dust happened). It currently remains just to displace Ore and because it exists not only in Community Resource Pack but in Classic Stock Resources.
 
 ## Silicates
-Any compound of Silion but primarily any oxide of Silicon. It goes without saying that sandy planets in particular, and any planet that isn't a frosty water world is bound to have a generous portion of Silicates. Silicates can be split for pure Silicon for making electronics, and Oxygen for life support and rocket propellant.
-Used by: MKS.
+The ore family of Silicon and maybe the primary constituent of beach sand. It is very important to MKS, leading into production of SpecializedParts but is also important to Sterling Systems for Silicon for its metal fuel cells.
 
-> Rational Resources provides a Silicates Splitter chain whose outputs are: Silicon, Oxygen.
+**Equivalent substance**: 
+- [Metasilicate](https://en.wikipedia.org/wiki/Metasilicate) : SiO<sub>3</sub>
 
 ## Spodumene
-[Spodumene](https://en.wikipedia.org/wiki/Spodumene) is a mineral with forumla LiAl(SiO3)2. Its use in KSPI-E is unknown to me but it entirely consists of elements that are defined and used in KSP mods, not just KSPI-E.
-Used by: KSPI-E.
+A resource used by KSPIE but also used by RR as the ore of Lithium for ion engines (currently only the MPDTs from NF Propulsion).
 
-> Rational Resources provides a SpodumeneSplitter chain whose outputs are: Lithium, Metals, Silicates, Aluminium. Lithium is used by Near Future Propulsion ion engines, Metals is used by off-world construction, Aluminium is used by KSPI-E and Silicon is used by MKS.
+**Equivalent substance**: 
+- [Spodumene](https://en.wikipedia.org/wiki/Spodumene) : LiAl(SiO<sub>3</sub>)<sub>2</sub>
 
 ## Substrate
-This is a very abstract resource and has no relation to any particular substances or crafted items so a Wikipedia link is not helpful. A substrate is anything that can be used as a medium on which, or in which, something else is built or grown. Rational Resources has no use for this but it leads into the production of USI's Polymers and Organics.
-Used by: MKS.
+An abstract resource native to MKS. It has, so far, been interpreted as especially vague per the understanding that "A substrate is anything upon which another thing can be grown, mechanically or biologically," so there has been no need for RR to try to remove or supplant it. This may change soon, as Substrate can be taken to mean a biological culture, alive (that it may produce food) or dead (representing fossil material, from which long-chain hydrocarbons may be procured).
 
 ## Uraninite
-[Uraninite](https://en.wikipedia.org/wiki/Uraninite) is a mineral and is the Ore of Uranium. Uraninite by itself is radioactive and needs to be handled with great care, though not as much care as refined, pure Uranium. Uraninite harvesting and processing are provided by Rational Resources Blacksmith, KSPI-E and MKS. Other mods may provide for processing but not for harvesting.
+An ore of Uranium, used by MKS and processed into EnrichedUranium which is used by all stockalike fission reactor mods.
+
+**Equivalent substance**: 
+- [Uraninite](https://en.wikipedia.org/wiki/Uraninite) : UO<sub>2</sub>
+
+# Intermediate
+## Chemicals
+An abstract resource native to MKS and one of its ingredients to MaterialKits production, however, it will soon be implemented in RR for the production of some propellants, namely SolidFuel and its kind in Chemical Technologies.
+
+**Ingredients**: 
+- Minerals + Gypsum + LqdNitrogen
+
+## MaterialKits
+An abstract resource native to MKS and with the same purpose as the RocketParts resource. RR does not have a direct use this resource but currently provides a simpler recipe for it.
+
+**Ingredients**: 
+- Minerals + Metals (up to RR release 3.7)
+- Minerals + Carbon (at RR release 3.8)
+
+## Metals
+An abstract resource which, under USI, may represent several niche metals but due to preceding Extraplanetary Launchpads integration and RR's support of resources for other niche metals, this resource is treated as simply pure Iron, as is the case with EL's Metal resource.
+
+**Equivalent substance**: 
+- [Iron](https://en.wikipedia.org/wiki/Iron) : Fe
+
+
+## 
+
+# Core Elements
+## Carbon
+RR provides for the procurement of both pure Carbon and its major oxides.
+- Carbon: An ingredient of the nuclear fuels for Sterling Systems fission reactors. It may also be used directly (potentially as nanotubes) as a radiation shielding material and as superstructure for ship parts in mods with implied advancements in material science.
+- Carbon Monoxide: A fuel option for chemical rockets via RR Squad, fuel cells and NTRs via RR Nuclear Family.
+- Carbon Dioxide: A fuel option for NTRs via RR Nuclear Family. This or pure Carbon may emerge from RR-alike Ore refining recipes.
+
+## Hydrogen
+RR primarily endorses Hydrogen as the fuel for chemical rockets (in the overall primary point of encouraging Hydrates mining and Hydrolox rocektry). It may be obtained in bulk through the RR Water Splitter recipe. LiquidFuel cannot be omnipresent, but Hydrogen and Water definitely are, hence this argument. The core of the gameplay loop is then:
+- Mine Hydrates --> Use the Hydrates Splitter and get Water --> Use the Water Splitter and get Hydrogen and Oxygen
+- Anywhere that Water and Hydrogen can be found, so can Deuterium, which players (fusion fuel enjoyers) have very high demand for.
+
+## Fluorine
+A recent addition to the roster (at RR release 3.5), the natural and most basic of super-oxidizer. It enables an option for much desired higher performance bi-propellant rockets for everywhere use (if one is to ignore the fact that the plumes will likely consist of super-acid or if one will wisely use this anywhere that these plumes don't get to waft around and soak into nearby life-related objects).
+
+## Nitrogen
+A very important resource with respect to Kerbalism compatibility. RR ensures that this one is everywhere that it needs to be so that it can be replenished in Kerbalism-compatible habitates and used to make Ammonia for the greenhouses. Nitrogen can be found in not just breathable atmospheres but the atmospheres of worlds that aren't breathable (due to possesing Nitrogen without Oxygen) and in the surfaces of Nitrogen ice worlds (in whichever planet packs provide those).
+
+## Oxygen
+A very important resource with respect to Kerbalism compatibility but also, coincidentally, MKS compatibility. It's naturally abundant and it's all over the place in ISRU recipes.
+
+# Propellants
+## LiquidFuel
+An abstract resource and the most basic of rocket fuels. It is interpreted in stock as "Whatever this particular engine needs" but is treated by RR as the long-chain hydrocarbon, [Dodecane](https://en.wikipedia.org/wiki/Dodecane) (C<sub>12</sub>H<sub>26</sub>).
+
+## Oxidizer
+An abstract resource and the most basic of rocket fuels. It is interpreted in stock as "Whatever this particular bi-propellant engine needs" but is treated by RR and Kerbalism as Hydrogen Peroxide (H<sub>2</sub>O<sub>2</sub>) due to the stock tanks not being largely treated as cryogenic and Peroxide being known as the best oxidizer that is non-toxic and can be stored at room temperature.
+
+## SolidFuel
+An abstract resource. It is typically treated as the complex rubber-like material burned by solid rocket motors. Its forumla has been reasoned to be Ammonium Perchlorate (or Chemicals) + Aluminium + HTPB.
+
+## Ammonia
+Among the NTR propellant options in RR Nuclear Family, Ammonia is the third-best, having half the Isp of Hydrogen. It may naturally occur at ice planets and is provided as part of Kerbalism compatibility.
+
+## Argon
+Argon is for the most part, THE ion drive propellant. It is un-dense and very easy to acquire in contrast to Xenon. It is known to be found in Hydrates and is popularized by the ion engines from NF Propulsion. 
+
+## Boron
+In compatiblity with Chemical Technologies (at RR release 3.8) and alongside rising interest in fusion reactor mods for KSP, RR is beginning to provide for the production of Boron, Diborane (B<sub>2</sub>H<sub>6</sub>) and Pentaborane (B<sub>5</sub>H<sub>9</sub>).
+
+## Ethanol
+Ethanol support is currently an edge case with this question underlying it, "What if greenhouses could purposely decay food into alcohol, which is a useable propellant?" Currently, RR only provides for Ethanol storage and its use in stockalike fuel cells. Ethanol production is up to the life support mods and may occur in Moldavite Machines.
+
+## Lithium
+A common metal (or is it?) popularized by NF Propulsion. It is not as dense as Argon but is used by the highest thrust ion engines from that mod, the MPDTs. RR provides the Spodumene Splitter recipe so Lithium stores can be replenished in-situ. At some point Lithium6 may be added as an output of that recipe.
+
+## Methane
+A common propellant and short-chain hydrocarbon. It can be easily produced in-situ from its components rather than need to be distilled from a dense and hard to find source material, and it is favored for its decent density and performance vs Hydrogen. It is the second-best NTR propellant in RR Nuclear Family, the secondary fuel option for cryogenic engines and stockalike fuel cells and it is likely to occur at ice planets and not just whichever terran planet happens to have plants and fossil matter.
