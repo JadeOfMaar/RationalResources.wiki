@@ -22,6 +22,7 @@ As of release 0.9.2, this mod provides [nuclear engines](Propulsion) to provide 
 # Compatibility
 Known planet packs that possess their own configurations for this mod:
 * Celestial Harmony
+* Cosmic Serenity
 * Galaxies Unbound (partially)
 * JNSQ
 * Kerbal Sized Real Solar System
